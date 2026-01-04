@@ -1,0 +1,91 @@
+
+.header_nav #about
+{
+    color: #38C838;
+     
+}
+.about_us
+{
+    margin:0%;
+    padding:1.2%;
+    gap: 2%;
+}
+
+.about-first
+{
+    
+    gap: 2%;
+    display: flex;
+}
+.about-header
+{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 2%;
+    font-weight: 400;
+    font-size: 36px;
+}
+.about-header::before, .about-header::after 
+{
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #000000;
+    margin: 0 8px;
+}
+.about-description
+{
+    display: flex;
+    text-indent: 50px;
+    text-align: justify;
+    line-height: 2.6;
+}
+.about-first img
+{
+    width: 330%;
+    height: 18rem;
+    border-radius: 10px;
+    
+}
+
+/* ------------ */
+
+.about-second
+{
+    gap: 2%;
+    display: flex;
+}
+.about-description
+{
+    text-indent: 50px;
+    text-align: justify;
+    line-height: 2;
+    justify-content: center;
+    align-items: center;
+}
+.about-second img
+{
+    width: 290%;
+    height: 19rem;
+    border-radius: 10px;
+}
+.platform-container
+{
+    display: flex;
+    margin-left: 2.5rem;
+    gap: 7%;
+
+}
+.platform-option a
+{
+    justify-content: center;
+    align-items: center;
+    display: inline-flex;
+    border-radius: 8px;        text-decoration: none;
+    color: #000;
+}
+.platform-option img
+{
+    height: 30px;
+    margin-right: 8px;
+}

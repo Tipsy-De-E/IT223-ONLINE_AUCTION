@@ -1,0 +1,171 @@
+/* View Payment Modal Styles */
+.viewpaymentadmin {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    overflow: auto;
+}
+
+.payment-content {
+    background-color: #ffffff;
+    margin: 7% auto;
+    padding: 27px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    width: 71%;
+    position: relative;
+    height: 77%;
+    top: -9%;
+}
+
+.paymentallcontainer {
+    border-radius: 8px;
+    height: 93%;
+    position: relative;
+    top: 1%;
+}
+
+.layer1modal {
+    height: 17rem;
+    display: flex;
+    left: 0%;
+    position: relative;
+    width: 100%;
+    top: -1%;
+}
+
+.modalimage-container {
+    display: flex;
+    width: 71%;
+    left: 2%;
+    position: relative;
+    overflow: hidden;
+    column-gap: 2%;
+    height: 16rem;
+}
+
+.imagecontent {
+    width: 100%;
+    height: 100%;
+}
+
+.image-auction {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+}
+
+.modalform1-container {
+    position: relative;
+    display: flex;
+    left: 37%;
+    width: 58%;
+    top: -50%;
+    height: 45%;
+}
+
+.modalform-container {
+    flex: 1;
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25);
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 2%;
+    height: 93%;
+}
+
+.firstform {
+    position: relative;
+    width: 58%;
+    display: flex;
+    flex-direction: column;
+    height: 98%;
+    top: 11%;
+    row-gap: 12px;
+    left: 0.56rem;
+}
+
+.rowform, .rowform2 {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.rowform label, .rowform2 label {
+    font-weight: 600;
+    color: #333;
+}
+
+.auction-static {
+    color: #666;
+}
+
+.modalform-3container {
+    position: relative;
+    top: -45%;
+    width: 58%;
+    left: 37%;
+}
+
+.modalform-3container-content {
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25);
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 2%;
+}
+
+.thirdform {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px;
+}
+
+.later2modal {
+    position: relative;
+    top: -40%;
+    width: 86%;
+    left: 1%;
+}
+
+.modalform-2container {
+    position: relative;
+    width: 66%;
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25);
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.innerform-container {
+    display: flex;
+    flex-direction: column;
+    width: 98%;
+}
+
+.firstshipform {
+    position: relative;
+    left: 1%;
+}
+
+.rowshipform1 {
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.rowshipform1 h2 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.rowshipform1 label {
+    font-weight: 600;
+    color: #333;
+} 

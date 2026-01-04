@@ -1,0 +1,168 @@
+Array
+(
+    [Auction_title] => kuan
+    [Artist_name] => dwadwad
+    [Date_release] => 2025-04-16
+    [Description] => dwada
+    [Category_id] => 1
+    [Subcategory_id] => 1
+    [Medium_id] => 4
+    [Style_id] => 6
+    [Material_id] => 4
+    [Orientation_id] => 3
+    [Size_id] => 4
+    [Canvas_id] => 7
+    [Starting_bid] => 201.01
+    [Highest_bid] => 5001.01
+    [Ship_id] => 2
+    [Shipping_Fee] => 101.01
+    [Startdate] => 2025-05-26T23:18
+    [enddate] => 2025-05-27T17:14
+    [Time_left] => 64560000
+    [Current_highestbid] => 201.01
+    [AuctionStatus_id] => 1
+)
+Array
+(
+    [Auction_title] => Two figures
+    [Artist_name] => what
+    [Date_release] => 2025-04-09
+    [Description] => whatwhatwhat
+    [Category_id] => 1
+    [Subcategory_id] => 1
+    [Medium_id] => 8
+    [Style_id] => 4
+    [Material_id] => 2
+    [Orientation_id] => 1
+    [Size_id] => 1
+    [Canvas_id] => 4
+    [Starting_bid] => 101.01
+    [Highest_bid] => 5001.01
+    [Ship_id] => 1
+    [Shipping_Fee] => 30.01
+    [Startdate] => 2025-05-26T23:24
+    [enddate] => 2025-05-28T11:24
+    [Time_left] => 129600000
+    [Current_highestbid] => 101.01
+    [AuctionStatus_id] => 1
+)
+Array
+(
+    [Auction_title] => Kuan
+    [Artist_name] => qwerty
+    [Date_release] => 2025-04-18
+    [Description] => qwerty
+    [Category_id] => 2
+    [Subcategory_id] => 2
+    [Medium_id] => 6
+    [Style_id] => 7
+    [Material_id] => 4
+    [Orientation_id] => 1
+    [Size_id] => 5
+    [Canvas_id] => 1
+    [Starting_bid] => 4001.01
+    [Highest_bid] => 100001.01
+    [Ship_id] => 1
+    [Shipping_Fee] => 2001.01
+    [Startdate] => 2025-05-28T23:30
+    [enddate] => 2025-05-30T17:27
+    [Time_left] => 151020000
+    [Current_highestbid] => 4001.01
+    [AuctionStatus_id] => 1
+)
+Array
+(
+    [Auction_title] => Two Figures
+    [Artist_name] => true
+    [Date_release] => 2025-03-22
+    [Description] => true
+    [Category_id] => 4
+    [Subcategory_id] => 3
+    [Medium_id] => 13
+    [Style_id] => 13
+    [Material_id] => 4
+    [Orientation_id] => 3
+    [Size_id] => 6
+    [Canvas_id] => 7
+    [Starting_bid] => 201.01
+    [Highest_bid] => 501.01
+    [Ship_id] => 1
+    [Shipping_Fee] => 101.01
+    [Startdate] => 2025-05-30T23:35
+    [enddate] => 2025-06-08T14:33
+    [Time_left] => 745080000
+    [Current_highestbid] => 201.01
+    [AuctionStatus_id] => 1
+)
+Array
+(
+    [Auction_title] => major
+    [Artist_name] => minormajor
+    [Date_release] => 2019-07-18
+    [Description] => weakweak
+    [Category_id] => 1
+    [Subcategory_id] => 1
+    [Medium_id] => 3
+    [Style_id] => 6
+    [Material_id] => 2
+    [Orientation_id] => 3
+    [Size_id] => 3
+    [Canvas_id] => 5
+    [Starting_bid] => 101.01
+    [Highest_bid] => 200001.01
+    [Ship_id] => 2
+    [Shipping_Fee] => 51.01
+    [Startdate] => 2025-05-27T23:58
+    [enddate] => 2025-05-31T15:55
+    [Time_left] => 316620000
+    [Current_highestbid] => 101.01
+    [AuctionStatus_id] => 1
+)
+Array
+(
+    [Auction_title] => fawfwafwaf
+    [Artist_name] => fwafawfawf
+    [Date_release] => 2025-04-16
+    [Description] => fwafawf
+    [Category_id] => 1
+    [Subcategory_id] => 1
+    [Medium_id] => 4
+    [Style_id] => 7
+    [Material_id] => 3
+    [Orientation_id] => 2
+    [Size_id] => 5
+    [Canvas_id] => 7
+    [Starting_bid] => 201.01
+    [Highest_bid] => 501.01
+    [Ship_id] => 2
+    [Shipping_Fee] => 51.01
+    [Startdate] => 2025-05-27T01:14
+    [enddate] => 2025-06-04T06:13
+    [Time_left] => 709140000
+    [Current_highestbid] => 201.01
+    [AuctionStatus_id] => 1
+)
+Array
+(
+    [Auction_title] => Okay
+    [Artist_name] => Luke
+    [Date_release] => 2025-03-19
+    [Description] => OKAYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY
+    [Category_id] => 1
+    [Subcategory_id] => 1
+    [Medium_id] => 5
+    [Style_id] => 8
+    [Material_id] => 5
+    [Orientation_id] => 2
+    [Size_id] => 6
+    [Canvas_id] => 4
+    [Starting_bid] => 201.01
+    [Highest_bid] => 10001.01
+    [Ship_id] => 2
+    [Shipping_Fee] => 301.01
+    [Startdate] => 2025-02-19T00:33
+    [enddate] => 2025-05-28T08:35
+    [Time_left] => 8496120000
+    [Current_highestbid] => 201.01
+    [AuctionStatus_id] => 1
+)

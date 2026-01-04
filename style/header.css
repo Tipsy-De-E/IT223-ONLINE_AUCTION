@@ -1,0 +1,123 @@
+
+/*-------HEADER------*/
+*
+{
+    font-family: roboto;
+}
+.header
+{
+    margin: 0%;
+    padding: 0%;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 5px 4px rgba(0, 0, 0, 0.2);
+}
+.header_margin-section
+{
+   width: 1550px;
+   max-width: 100%;
+   margin: auto;
+}
+
+.header_container
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0 5px 0;
+
+}
+.header_Logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.header_text h2 {
+    position: flex;
+    width: 210px;
+    height: 38px;
+    left: 146px;
+    top: 18px;
+
+    font-family: 'Amaranth';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 36px;
+
+    background: linear-gradient(90deg, #44CC3C 0%, #022800 31.5%, #50974C 58.5%, #469642 92%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+
+}
+.header_text p {
+    margin: 0;
+    font-size: 14px;
+    color: #555;
+}
+p.tagline {
+    margin: 0;
+    font-size: 18px;
+    color: #000000;
+    font-family: "Amaranth";
+    font-weight: 400;
+    font-style: italic;
+}
+p.subtext {
+    margin-top: 2px;
+    font-size: 16px;
+    color: #00000092;
+    font-family: "Amaranth";
+    font-weight: 400;
+    font-style: italic;
+}
+
+.header_Logo img
+{
+    width: 120px;
+    height: 90px;
+    border-radius: 2rem;
+}
+
+.header_nav a
+{
+    text-decoration: none;
+    font-weight: 600;
+    color: #000;
+    padding: 0 40px 0 40px;
+    font-family: "Roboto Flex", sans-serif;
+}
+.header_nav a:hover
+{
+    color: #38C838;
+    border-bottom: 1px solid #ffffff;
+    padding-bottom: 10px;
+    /* transition: 0.5s ease-in-out; */
+}
+
+/* .header_nav #index
+{
+    color: #38C838;
+     
+} */
+/* .header_nav #bidding
+{
+    color: #38C838;
+  
+}
+    .header_nav #auction:active
+{
+    color: #38C838;
+
+}
+.header_nav #about
+{
+    color: #38C838;
+
+}
+.header_nav #contact
+{
+    color: #38C838;
+
+} */
+

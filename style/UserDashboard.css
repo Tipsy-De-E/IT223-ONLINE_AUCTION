@@ -1,0 +1,460 @@
+@import 'header.css';
+@import url('help.css');
+@import url('settings.css');
+@import url('transaction.css');
+*
+{
+  margin: 0%;
+  padding: 0%;
+}
+#won-bid
+{
+    font-weight: bold;
+    font-size: 18px;
+}
+#personal-info
+{
+    transform: scale(1.4);
+}
+.info_container
+{
+    max-width: 100%;   
+    display: flex;
+    position: absolute;
+    height: auto;
+    height: 85px;
+    width: 84.6%;   
+    left: 208px;
+    top: 110px;
+    background: #ffffff;
+    box-shadow: 0px 5px 3px rgba(0, 0, 0, 0.25);
+}
+.topbar 
+{
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    padding: 10px 20px; 
+}
+  
+.search-bar 
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 16px;
+    gap: 8px;
+    
+    width: 662px;
+    height: 26px;
+    top: 144px;
+    
+    background: linear-gradient(0deg, #FFFFFF, #FFFFFF), #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 2px 5px 1px rgba(0, 0, 0, 0.14);
+    border-radius: 9999px;
+    margin-right: 90px;
+}
+  
+.icons
+{
+    display: flex;
+    align-items: center;
+    gap: 90px;
+}
+  
+.icon 
+{
+    margin-top: 9px;
+    width: 40px;
+    height: 40px;
+    gap: 90px;
+    
+}
+.icon-link 
+{
+    display: inline-block;
+    gap: 90px;
+    transition: transform 0.2s ease;
+}
+  
+.icon-link:hover 
+{
+    transform: scale(1.2);
+}
+.info-box 
+{
+    margin: auto;
+    text-align: center;
+}
+.picture img
+{
+    margin-top: 20px;
+    position:relative;
+    width: 123px;
+    height: 123px;
+    border-radius:400px;    
+    filter: drop-shadow(0px 5px 4px rgba(0, 0, 0, 0.744));
+
+}
+.profile-name
+{
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 600px;
+    
+}
+ .user-container 
+ {
+    width: 181px;
+    max-width: 100%;
+    height: 73rem;
+    padding: 10px;
+    border-radius: 5px;
+    font-family: "Roboto Flex", sans-serif;
+    font-size: 14px;
+    background-color: #fff;
+    box-shadow: 4px 0px 4px rgba(0, 0, 0, 0.25);
+}
+
+ .userDashboard
+{
+    margin-top: 6px;
+    background: #FFFFFF;
+    box-shadow: 4px 0px 4px rgba(0, 0, 0,0.25);
+}
+.user-container 
+{
+    padding: 10px;
+    border-radius: 5px;
+    font-family: "Roboto Flex", sans-serif;
+    font-size: 14px;
+    background-color: #fff;
+}
+#bio-display
+{
+    padding: 5%;
+    border-radius: 10px;
+    border: 1px rgba(0, 0, 0, 0.333) solid;
+    resize: none;
+    width: 83%;
+    height: 60px;
+    margin: 15px 5px auto;
+    box-shadow: 4px 0px 4px rgba(0, 0, 0,0.25);
+    font-size: 18px;
+    font-family: "Roboto Flex", sans-serif;
+}   
+.MyBid{
+    cursor: pointer;
+}
+.my-bid
+{
+    margin-top: 10px;
+    font-size: 27px;
+    font-weight: 600;
+    text-align: center;
+}
+.MyBid a
+{
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    transition: background-color 0.3s;
+}
+
+.MyBid a.active {
+    background-color: #f0f0f0;
+    border-radius: 5px;
+}
+
+.MyBid a span {
+    transition: color 0.3s;
+}
+.MyBid a:hover span {
+    color: #38C838;
+}
+.MyBid a.active span {
+    color: #38C838;
+    font-weight: bold;
+}
+
+.icon-bid
+{
+    width: 30px;
+}
+
+ a:hover
+{
+    color: green;
+}
+.choose-options .options
+{
+  
+    position: absolute;
+    left: 1175PX;
+    top: 225px;
+    width: 150px;
+    height: 35px;
+    border: 1px solid rgba(0, 0, 0, 0.298);
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 1px 5px 5px rgba(0, 0, 0, 0.25);
+    font-size: 20px;
+    text-indent: 10px;
+    border-radius: 10px;
+} 
+
+
+.won-bid-container
+{   
+    position: absolute;
+    margin-left: 207px;
+}
+.won-bid-content
+{
+    position: absolute;
+    width: auto;
+    height: 10px;
+}   
+.won-bid-box
+{
+   
+    display: flex;
+    position:relative;
+    width: 1050px;
+    height: 190px;
+    left: 10px;
+    bottom: 1040px;
+    gap: 15px;
+    padding: 20px;
+    margin: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.298);
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0px 5px 5px 0px rgba(0, 0, 0, 0.396);
+}
+.won-bid-details    
+{
+    text-indent: 10px;
+}
+.won-bid-image img 
+{
+    width: 150px;
+    height: 190px;
+    border-radius: 10px;
+    margin-bottom: 100px;
+}
+
+.won-bid-details .title
+{
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+  
+.won-bid-details p 
+{
+    margin: 5px 0;
+}
+.won-bid-details .current_bid
+{
+    font-size: 20px;
+    margin-top: 27px;
+}
+.choose-options .options
+{
+  
+    position: absolute;
+    left: 1175PX;
+    top: 225px;
+    width: 150px;
+    height: 35px;
+    border: 1px solid rgba(0, 0, 0, 0.298);
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 1px 5px 5px rgba(0, 0, 0, 0.25);
+    font-size: 20px;
+    text-indent: 10px;
+    border-radius: 10px;
+}   
+.status {
+    position: absolute;
+    top: 20px; 
+    left: 500px;
+    
+}
+
+.status-container .won
+{   
+    background-color: #38C838;
+    border-radius: 40px;
+    width: 120px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.status-container p
+{
+    color:white;
+    font-weight: 600;
+    font-family: "Roboto", sans-serif;
+
+}
+#time-status .status-time
+{
+    color: #FF0000;
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: 'Roboto Condensed', sans-serif;
+
+}
+.view-auction {
+    position: absolute;
+    top: 170px;
+    right: 200px;
+    width: 157px;
+    height: 42px;
+    border-radius: 10px;
+    background: #FFFFFF;
+    border: 2px solid rgba(56, 200, 56, 0.33);
+    color: rgba(80, 151, 76, 0.86);
+    font-size: 20px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.view-auction:hover {
+    background-color: #38C838;
+    color: white; /* This will change text to white */
+    border-color: #38C838;
+}
+
+.view-checkout {
+    position: absolute;
+    top: 170px;
+    right: 30px;
+    width: 157px;
+    height: 42px;
+    border-radius: 10px;
+    background-color: #38C838;
+    border: none;
+    color: white;
+    font-size: 20px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.view-checkout:hover {
+    background-color: #33b533; /* Slightly darker green on hover */
+}
+
+.main-content {
+    padding: 20px;
+    min-height: 400px;
+}
+.transaction-bid-container
+{   
+    position: absolute;
+    margin-left: 207px;
+}
+.transaction-bid-content
+{
+    position: absolute;
+    width: auto;
+    height: 10px;
+}   
+.transaction-bid-box
+{
+   
+    display: flex;
+    position:relative;
+    width: 1050px;
+    height: 190px;
+    left: 10px;
+    bottom: 1040px;
+    gap: 15px;
+    padding: 20px;
+    margin: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.298);
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0px 5px 5px 0px rgba(0, 0, 0, 0.396);
+}
+.transaction-bid-details    
+{
+    text-indent: 10px;
+}
+.transaction-bid-image img 
+{
+    width: 150px;
+    height: 190px;
+    border-radius: 10px;
+    margin-bottom: 100px;
+}
+
+.transaction-bid-details .title
+{
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+  
+.transaction-bid-details p 
+{
+    margin: 5px 0;
+}
+.transaction-bid-details .current_bid
+{
+    font-size: 20px;
+    margin-top: 27px;
+}
+.status {
+    position: absolute;
+    top: 20px; 
+    left: 500px;
+    
+}
+
+#complete
+{   
+    background-color: #38C838;
+    border-radius: 40px;
+    width: 120px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#pending
+{   
+    background-color: #F18A12;
+    border-radius: 40px;
+    width: 120px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#failed
+{
+    background-color: #EF1B1A;
+    border-radius: 40px;
+    width: 120px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.status-container p
+{
+    color:white;
+    font-weight: 600;
+    font-family: "Roboto", sans-serif;
+
+}

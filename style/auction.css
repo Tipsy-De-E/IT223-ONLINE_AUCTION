@@ -1,0 +1,290 @@
+@import 'footer.css';
+@import 'search.css';
+*
+{
+  margin: 0%;
+  padding: 0%;
+}
+/* --------------------- */
+.category
+{
+    margin: 0%;
+    padding: 0%;
+    left: 207;
+      width: 1310px;  
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 5px 4px rgba(0, 0, 0, 0.2);
+    gap: 106;
+}
+.category_margin-section
+{
+    width: 1350px;
+    max-width: 100%;
+}
+
+.category_container
+{
+    max-width: 100%;
+    max-height: 100%;
+    height: 65px;
+    width: 84.6%;  
+    left: 208px;
+    top: 200px;
+    gap: 106px;
+    background: #ffffff;
+    box-shadow: 0px 5px 3px rgba(0, 0, 0, 0.25);  
+    display: flex;
+    position: absolute;
+
+  } 
+
+
+
+/* ------------- */
+
+.category .category-specification
+{
+    
+    cursor: pointer;
+    justify-content: center;
+    font-weight: bold;
+    padding: 10px;
+    margin: 10px;
+
+}
+.category a
+{
+    margin: 8px;
+    margin-left: 15px;
+    text-decoration: none;
+    color: #000000;
+    text-decoration: none;
+}
+
+.category span:hover
+{
+    color: #38C838;
+    padding-bottom: 10px;
+    transition: 0.2s;
+}
+
+/* ------------ */
+ .filter-box {
+    width: 230px;
+    padding: 10px;
+    border-radius: 5px;
+    font-family: "Roboto Flex", sans-serif;
+    font-size: 14px;
+    background-color: #fff;
+    box-shadow: 4px 0px 4px rgba(0, 0, 0, 0.25);
+  }
+  
+  .filter-group {
+    margin-bottom: 5px;
+    margin: 10px;
+  }
+  
+  .filter-heading {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 20px;
+  }
+  
+  .subheading {
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    text-indent: 30px;
+  }
+  label {
+    display: block;
+    margin: 2px 0;
+    text-indent: 50px;
+  }  
+ #auction
+  {
+      color: #38C838;
+  
+  }
+/* -------- */
+.filter-panel
+{
+    margin-top: 6px;
+    background: #FFFFFF;
+    box-shadow: 4px 0px 4px rgba(0, 0, 0, 0.25);
+}
+
+
+.filter-box 
+{
+    width: 181px;
+    max-width: 100%;
+    height: 1000px;
+    padding: 10px;
+    border-radius: 5px;
+    font-family: "Roboto Flex", sans-serif;
+    font-size: 14px;
+    background-color: #fff;
+}
+
+.filter-heading p
+{
+    position: absolute;
+    font-size: 20px;
+    left: 14px;
+    margin: 20px;
+
+    font-family: 'Roboto Condensed';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 24px;
+
+    display: flex;
+    align-items: center;
+    letter-spacing: 1px;
+
+    color: #000000;
+}
+  
+  .filter-group 
+  {
+    margin-bottom: 5px;
+    margin: 10px;
+  }
+  
+  .filter-heading 
+  {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 20px;
+  }
+  
+  .subheading 
+  {
+    font-size: 15px;
+    margin-top: 5px;
+    margin-bottom: 9px;
+    font-weight: bold;
+    text-indent: 30px;
+  }
+  label 
+  {
+    display: block;
+    margin: 2px 0;
+    text-indent: 15px;
+    
+  }
+  label input
+  {
+    text-indent: 10px;
+  }
+  
+
+  /* ---------------- */
+  
+.products
+  {
+    position: absolute;
+    width: 1366px;
+    max-width: 100%;
+    height: 85px;
+    top: 270px;
+    display: flex;
+    text-wrap: wrap;
+  }
+.painting-products-container 
+{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 15px;
+    margin: auto;
+    position: relative;
+    margin-left: 207px;
+}
+.painting-products
+{
+  display: flex;
+  flex-wrap: wrap; 
+  align-items: flex-start; 
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+
+}
+  
+.product-card 
+{
+    display: flex;
+    background-color: #fff;
+    width: 255px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex-direction: column;
+    transition: transform 0.2s ease-in-out;
+}
+.product-card:hover 
+{
+    transform: scale(1.05);
+}
+.product-image
+{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+  
+.product-details 
+{
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.product-header 
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+  
+.product-name 
+{
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+}
+  
+.product-time 
+{
+    font-size: 14px;
+    color: #666;
+}
+.product-author,
+.product-bid 
+{
+    font-size: 14px;
+    color: #333;
+    margin: 0;
+}
+  
+.view-auction-btn 
+{
+    margin-top: 10px;
+    text-align: center;
+    padding: 8px 0;
+    background-color: #38C838;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+  
+.view-auction-btn:hover 
+{
+    background-color: #02d40d;
+} 

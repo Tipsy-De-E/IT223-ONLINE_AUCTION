@@ -1,0 +1,82 @@
+@import 'afterlogin.css';
+
+.date-release p
+{
+    position: absolute;
+    font-size: 20px;
+    left: 14px;
+    margin: 20px;
+
+    font-family: 'Roboto Condensed';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 24px;
+
+    display: flex;
+    align-items: center;
+    letter-spacing: 1px;
+
+    color: #000000;
+}
+
+
+/*
+icon 
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 12.5%;
+bottom: 12.5%;
+
+/* M3/sys/light/on-surface 
+background: #1D1B20;
+
+
+/* icon 
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 12.5%;
+bottom: 12.5%;
+
+/* M3/sys/light/on-surface 
+background: #1D1B20; */
+
+.filter-box {
+    width: 230px;
+    padding: 10px;
+    border-radius: 5px;
+    font-family: "Roboto Flex", sans-serif;
+    font-size: 14px;
+    background-color: #fff;
+  }
+  
+  .filter-group {
+    margin-bottom: 5px;
+    margin: 10px;
+  }
+  
+  .filter-heading {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 20px;
+  }
+  
+  .subheading {
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    text-indent: 30px;
+  }
+  label {
+    display: block;
+    margin: 2px 0;
+    text-indent: 50px;
+  }
+  
+
+

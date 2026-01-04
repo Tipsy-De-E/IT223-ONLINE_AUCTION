@@ -1,0 +1,1075 @@
+register.php called
+register.php called
+register.php called
+register.php called
+register.php called
+POST: Array
+(
+)
+
+register.php called
+POST: Array
+(
+)
+
+register.php called
+POST: Array
+(
+)
+
+register.php called
+POST: Array
+(
+    [firstname] => lukeq1
+    [lastname] => CABATINGAN
+    [username] => lukeee
+    [phone] => 09923909343
+    [email] => cabatinganlukezichri@gmail.com
+    [birthdate] => 2001-02-12
+    [password] => 12313
+    [gender] => Male
+    [address] => Zone 2 Jampason Jasaan Misamis Oriental
+    [city] => dwadawd
+    [postal_code] => 9003
+    [state] => Philippines
+    [check] => check
+)
+
+Array
+(
+    [firstname] => lukeq1
+    [lastname] => CABATINGAN
+    [username] => lukeee
+    [phone] => 09923909343
+    [email] => cabatinganlukezichri@gmail.com
+    [birthdate] => 2001-02-12
+    [password] => 12313
+    [gender] => Male
+    [address] => Zone 2 Jampason Jasaan Misamis Oriental
+    [city] => dwadawd
+    [postal_code] => 9003
+    [state] => Philippines
+    [check] => check
+)
+Inserted ID: 1
+register.php called
+POST: Array
+(
+    [firstname] => Luke
+    [lastname] => cabatingan
+    [username] => cabz
+    [phone] => 865865
+    [email] => zichri6767@gmail.com
+    [birthdate] => 2004-02-12
+    [password] => 12345214124
+    [gender] => Male
+    [address] => Zone 2 Jampason Jasaan Misamis Oriental
+    [city] => dwadawd
+    [postal_code] => 9003
+    [state] => Philippines
+    [check] => check
+)
+
+Array
+(
+    [firstname] => Luke
+    [lastname] => cabatingan
+    [username] => cabz
+    [phone] => 865865
+    [email] => zichri6767@gmail.com
+    [birthdate] => 2004-02-12
+    [password] => 12345214124
+    [gender] => Male
+    [address] => Zone 2 Jampason Jasaan Misamis Oriental
+    [city] => dwadawd
+    [postal_code] => 9003
+    [state] => Philippines
+    [check] => check
+)
+Inserted ID: 2
+register.php called
+POST: Array
+(
+    [firstname] => Mariche
+    [lastname] => Rosales
+    [username] => mitche
+    [phone] => 09423634
+    [email] => zichri6767@gmail.com
+    [birthdate] => 2005-02-02
+    [password] => luk7676
+    [gender] => Female
+    [address] => Cabacungan
+    [city] => Jasaan
+    [postal_code] => 9003
+    [state] => Philippines
+    [check] => check
+)
+
+Array
+(
+    [firstname] => Mariche
+    [lastname] => Rosales
+    [username] => mitche
+    [phone] => 09423634
+    [email] => zichri6767@gmail.com
+    [birthdate] => 2005-02-02
+    [password] => luk7676
+    [gender] => Female
+    [address] => Cabacungan
+    [city] => Jasaan
+    [postal_code] => 9003
+    [state] => Philippines
+    [check] => check
+)
+Email already exists
+register.php called
+POST: Array
+(
+    [firstname] => Mariche
+    [lastname] => Rosales
+    [username] => mitche
+    [phone] => 09423634
+    [email] => mariche@gmail.com
+    [birthdate] => 2005-02-02
+    [password] => luk7676
+    [gender] => Female
+    [address] => Cabacungan
+    [city] => Jasaan
+    [postal_code] => 9003
+    [state] => Philippines
+    [check] => check
+)
+
+Array
+(
+    [firstname] => Mariche
+    [lastname] => Rosales
+    [username] => mitche
+    [phone] => 09423634
+    [email] => mariche@gmail.com
+    [birthdate] => 2005-02-02
+    [password] => luk7676
+    [gender] => Female
+    [address] => Cabacungan
+    [city] => Jasaan
+    [postal_code] => 9003
+    [state] => Philippines
+    [check] => check
+)
+Inserted ID: 3
+Array
+(
+    [auctionname] => dwadawdawd
+    [author_name] => 
+    [date_release] => 
+    [description] => dawdawdawd
+    [category_id] => 
+    [subcategory_id] => 
+    [medium_id] => 
+    [style_id] => 
+    [material_id] => 
+    [orientation_id] => 
+    [size_id] => 
+    [canvas_id] => 
+    [starting_bid] => 200000
+    [highest_bid] => 200000
+    [shipping_fee] => 200000
+    [Startdatetime] => 2025-05-24T01:43
+    [Starttime] => 
+    [Enddatetime] => 2025-05-24T20:45
+    [Endtime] => 
+    [payment_method] => 
+    [auction_status] => 
+)
+Array
+(
+    [auctionname] => fsefesfse
+    [author_name] => fesfesfesf
+    [date_release] => 2023-03-21
+    [description] => fesfesfesf
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 5
+    [style_id] => 1
+    [material_id] => 1
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 204000
+    [highest_bid] => 204000
+    [shipping_fee] => 204000
+    [Startdatetime] => 2025-05-24T13:28
+    [Starttime] => 
+    [Enddatetime] => 2025-06-25T21:29
+    [Endtime] => 
+    [payment_method] => Cash on Delivery
+    [auction_status] => Active
+)
+Array
+(
+    [auctionname] => fsefesfse
+    [author_name] => fesfesfesf
+    [date_release] => 2023-03-21
+    [description] => fesfesfesf
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 5
+    [style_id] => 1
+    [material_id] => 1
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 204000
+    [highest_bid] => 204000
+    [shipping_fee] => 204000
+    [Startdatetime] => 2025-05-24T13:28
+    [Starttime] => 
+    [Enddatetime] => 2025-06-25T21:29
+    [Endtime] => 
+    [payment_method] => Cash on Delivery
+    [auction_status] => Active
+)
+Array
+(
+    [auctionname] => yawa
+    [author_name] => fwafwaf
+    [date_release] => 2025-05-01
+    [description] => fwafawfawf
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 6
+    [style_id] => 1
+    [material_id] => 1
+    [orientation_id] => 3
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 204000
+    [highest_bid] => 204000
+    [shipping_fee] => 204000
+    [Startdatetime] => 2025-05-25T13:30
+    [Starttime] => 
+    [Enddatetime] => 2025-05-30T01:31
+    [Endtime] => 
+    [payment_method] => Cash on Delivery
+    [auction_status] => Active
+)
+Array
+(
+    [auctionname] => fawfwafaw
+    [author_name] => fawfawfaw
+    [date_release] => 2025-05-12
+    [description] => fawfawfawf
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 1
+    [style_id] => 1
+    [material_id] => 3
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 200000
+    [highest_bid] => 202000
+    [shipping_fee] => 202000
+    [Startdatetime] => 2025-05-06T23:32
+    [Enddatetime] => 2025-05-21T15:30
+    [payment_method] => Cash on Delivery
+    [auction_status] => Active
+)
+Array
+(
+    [auctionname] => wadawdawd
+    [author_name] => dwadawdaw
+    [date_release] => 2025-05-15
+    [description] => dwadawdwa
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 1
+    [style_id] => 1
+    [material_id] => 1
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 202000
+    [highest_bid] => 202000
+    [shipping_fee] => 202000
+    [Startdatetime] => 2025-05-12T02:39
+    [Enddatetime] => 2025-05-21T04:39
+    [payment_method] => Cash on Delivery
+    [auction_status] => Active
+)
+Array
+(
+    [auctionname] => weqweqwe
+    [author_name] => ewqewqewqe
+    [date_release] => 2025-05-12
+    [description] => wqewqeqw
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 3
+    [style_id] => 1
+    [material_id] => 1
+    [orientation_id] => 2
+    [size_id] => 1
+    [canvas_id] => 7
+    [starting_bid] => 212000
+    [highest_bid] => 204000
+    [shipping_fee] => 204000
+    [Startdatetime] => 2025-05-12T11:48
+    [Enddatetime] => 2025-05-28T02:51
+    [payment_method] => Paypal
+    [auction_status] => Pending
+)
+Array
+(
+    [auctionname] => vdxdvdxvdx
+    [author_name] => vdxvxdvdxv
+    [date_release] => 2025-05-13
+    [description] => vdxvxdv
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 5
+    [style_id] => 1
+    [material_id] => 3
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 204000
+    [highest_bid] => 204000
+    [shipping_fee] => 204000
+    [Startdatetime] => 2025-04-30T02:52
+    [Enddatetime] => 2025-05-26T17:58
+    [payment_method] => Paypal
+    [auction_status] => Suspended
+)
+Array
+(
+    [auctionname] => lkjlkjljk
+    [author_name] => ljkljklkjl
+    [date_release] => 2025-05-12
+    [description] => kjljkljk
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 7
+    [style_id] => 10
+    [material_id] => 1
+    [orientation_id] => 2
+    [size_id] => 1
+    [canvas_id] => 6
+    [starting_bid] => 204000
+    [highest_bid] => 204000
+    [shipping_fee] => 204000
+    [Startdatetime] => 2025-05-13T23:59
+    [Enddatetime] => 2025-05-29T02:03
+    [payment_method] => Paypal
+    [auction_status] => Suspended
+)
+Array
+(
+    [auctionname] => zxcxzc
+    [author_name] => cxzcxzc
+    [date_release] => 2025-05-20
+    [description] => xzczxczxc
+    [category_id] => 1
+    [subcategory_id] => 3
+    [medium_id] => 5
+    [style_id] => 6
+    [material_id] => 5
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 5
+    [starting_bid] => 204000
+    [highest_bid] => 204000
+    [shipping_fee] => 204000
+    [Startdatetime] => 2025-05-13T16:08
+    [Enddatetime] => 2025-05-12T15:04
+    [payment_method] => Paypal
+    [auction_status] => Suspended
+)
+Array
+(
+    [auctionname] => kljlkjlkj
+    [author_name] => lkjlkjlkj
+    [date_release] => 2024-10-09
+    [description] => lkjlkjl
+    [category_id] => 3
+    [subcategory_id] => 1
+    [medium_id] => 7
+    [style_id] => 9
+    [material_id] => 1
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 204000
+    [highest_bid] => 206000
+    [shipping_fee] => 204000
+    [Startdatetime] => 2025-05-04T03:16
+    [Enddatetime] => 2025-07-03T17:17
+    [payment_method] => Paypal
+    [auction_status] => Pending
+)
+Array
+(
+    [auctionname] => kljlkjlkj
+    [author_name] => lkjlkjlkj
+    [date_release] => 2024-10-09
+    [description] => lkjlkjl
+    [category_id] => 3
+    [subcategory_id] => 1
+    [medium_id] => 7
+    [style_id] => 9
+    [material_id] => 1
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 204000
+    [highest_bid] => 206000
+    [shipping_fee] => 204000
+    [Startdatetime] => 2025-05-04T03:16
+    [Enddatetime] => 2025-07-03T17:17
+    [payment_method] => Paypal
+    [auction_status] => Pending
+)
+Array
+(
+    [auctionname] => uipiup
+    [author_name] => piupuip
+    [date_release] => 2024-07-18
+    [description] => iupiupui
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 4
+    [style_id] => 5
+    [material_id] => 1
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 208000
+    [highest_bid] => 204000
+    [shipping_fee] => 204000
+    [Startdatetime] => 2025-05-01T03:21
+    [Enddatetime] => 2025-05-27T12:25
+    [payment_method] => Paypal
+    [auction_status] => Suspended
+)
+Array
+(
+    [auctionname] => 
+    [author_name] => 
+    [date_release] => 
+    [description] => 
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 1
+    [style_id] => 1
+    [material_id] => 1
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 200000
+    [highest_bid] => 200000
+    [shipping_fee] => 200000
+    [Startdatetime] => 
+    [Enddatetime] => 
+    [payment_method] => Cash on Delivery
+    [auction_status] => Active
+)
+Array
+(
+    [auctionname] => dawdwad
+    [author_name] => dwadawdwa
+    [date_release] => 2025-02-14
+    [description] => dwadwad
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 1
+    [style_id] => 7
+    [material_id] => 1
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 202000
+    [highest_bid] => 206000
+    [shipping_fee] => 206000
+    [Startdatetime] => 2025-04-30T12:26
+    [Enddatetime] => 2025-05-25T17:25
+    [payment_method] => Paypal
+    [auction_status] => Pending
+)
+Array
+(
+    [auctionname] => gfhfgh
+    [author_name] => hgfhfgh
+    [date_release] => 2025-04-04
+    [description] => hgfhfgh
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 1
+    [style_id] => 5
+    [material_id] => 1
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 202000
+    [highest_bid] => 202000
+    [shipping_fee] => 200000
+    [Startdatetime] => 2025-04-25T00:39
+    [Enddatetime] => 2025-06-05T04:40
+    [payment_method] => Cash on Delivery
+    [auction_status] => Suspended
+)
+Array
+(
+    [auctionname] => ytryrty
+    [author_name] => ytryrty
+    [date_release] => 2025-04-04
+    [description] => ytryrty
+    [category_id] => 4
+    [subcategory_id] => 1
+    [medium_id] => 8
+    [style_id] => 5
+    [material_id] => 5
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 204000
+    [highest_bid] => 204000
+    [shipping_fee] => 204000
+    [Startdatetime] => 2025-02-13T00:39
+    [Enddatetime] => 2025-08-06T00:39
+    [payment_method] => Cash on Delivery
+    [auction_status] => Active
+)
+Array
+(
+    [auctionname] => dasdsadsa
+    [author_name] => dsadasdas
+    [date_release] => 2025-04-09
+    [description] => dsadasdasd
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 6
+    [style_id] => 1
+    [material_id] => 4
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 202000
+    [highest_bid] => 204000
+    [shipping_fee] => 204000
+    [Startdatetime] => 2025-05-14T00:48
+    [Enddatetime] => 2025-06-04T05:48
+    [payment_method] => Paypal
+    [auction_status] => Pending
+)
+Array
+(
+    [auctionname] => dasdsadsa
+    [author_name] => dsadasdas
+    [date_release] => 2025-04-09
+    [description] => dsadasdasd
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 6
+    [style_id] => 1
+    [material_id] => 4
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 202000
+    [highest_bid] => 204000
+    [shipping_fee] => 204000
+    [Startdatetime] => 2025-05-14T00:48
+    [Enddatetime] => 2025-06-04T05:48
+    [payment_method] => Paypal
+    [auction_status] => Pending
+)
+Array
+(
+    [auctionname] => dasdsadsa
+    [author_name] => dsadasdas
+    [date_release] => 2025-04-09
+    [description] => dsadasdasd
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 6
+    [style_id] => 1
+    [material_id] => 4
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 202000
+    [highest_bid] => 204000
+    [shipping_fee] => 204000
+    [Startdatetime] => 2025-05-14T00:48
+    [Enddatetime] => 2025-06-04T05:48
+    [payment_method] => Paypal
+    [auction_status] => Pending
+)
+Array
+(
+    [auctionname] => czczxczxczx
+    [author_name] => czxcxzcxzc
+    [date_release] => 2025-04-25
+    [description] => xczxczxc
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 6
+    [style_id] => 1
+    [material_id] => 4
+    [orientation_id] => 2
+    [size_id] => 5
+    [canvas_id] => 1
+    [starting_bid] => 202000
+    [highest_bid] => 202000
+    [shipping_fee] => 202000
+    [Startdatetime] => 2025-04-08T03:00
+    [Enddatetime] => 2025-05-29T16:01
+    [payment_method] => Paypal
+    [auction_status] => Pending
+)
+Array
+(
+    [auctionname] => czczxczxczx
+    [author_name] => czxcxzcxzc
+    [date_release] => 2025-04-25
+    [description] => xczxczxc
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 6
+    [style_id] => 1
+    [material_id] => 4
+    [orientation_id] => 2
+    [size_id] => 5
+    [canvas_id] => 1
+    [starting_bid] => 202000
+    [highest_bid] => 202000
+    [shipping_fee] => 202000
+    [Startdatetime] => 2025-04-08T03:00
+    [Enddatetime] => 2025-05-29T16:01
+    [payment_method] => Paypal
+    [auction_status] => Pending
+)
+Array
+(
+    [auctionname] => dawd
+    [author_name] => wad
+    [date_release] => 2025-04-08
+    [description] => dwadwa
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 1
+    [style_id] => 1
+    [material_id] => 1
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 202000
+    [highest_bid] => 202000
+    [shipping_fee] => 202000
+    [Startdatetime] => 2025-04-11T12:02
+    [Enddatetime] => 2025-05-21T04:03
+    [payment_method] => Cash on Delivery
+    [auction_status] => Active
+)
+Array
+(
+    [auctionname] => gfawfwfa
+    [author_name] => fwafawf
+    [date_release] => 2025-03-14
+    [description] => fwafwaf
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 1
+    [style_id] => 1
+    [material_id] => 5
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 5
+    [starting_bid] => 202000
+    [highest_bid] => 202000
+    [shipping_fee] => 200000
+    [Startdatetime] => 2025-05-07T01:05
+    [Enddatetime] => 2025-06-05T06:03
+    [payment_method] => Cash on Delivery
+    [auction_status] => Active
+)
+Array
+(
+    [auctionname] => gfawfwfa
+    [author_name] => fwafawf
+    [date_release] => 2025-03-14
+    [description] => fwafwaf
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 1
+    [style_id] => 1
+    [material_id] => 5
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 5
+    [starting_bid] => 202000
+    [highest_bid] => 202000
+    [shipping_fee] => 200000
+    [Startdatetime] => 2025-05-07T01:05
+    [Enddatetime] => 2025-06-05T06:03
+    [payment_method] => Cash on Delivery
+    [auction_status] => Active
+)
+Array
+(
+    [auctionname] => awfawf
+    [author_name] => awfawfawf
+    [date_release] => 2025-04-10
+    [description] => fawfawf
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 1
+    [style_id] => 1
+    [material_id] => 1
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 202000
+    [highest_bid] => 202000
+    [shipping_fee] => 202000
+    [Startdatetime] => 2025-04-26T01:07
+    [Enddatetime] => 2025-07-17T13:09
+    [payment_method] => Cash on Delivery
+    [auction_status] => Active
+)
+Array
+(
+    [auctionname] => jyjyjg
+    [author_name] => jygjgyjgyj
+    [date_release] => 2025-04-24
+    [description] => jygjygj
+    [category_id] => 1
+    [subcategory_id] => 1
+    [medium_id] => 1
+    [style_id] => 1
+    [material_id] => 1
+    [orientation_id] => 1
+    [size_id] => 1
+    [canvas_id] => 1
+    [starting_bid] => 202000
+    [highest_bid] => 202000
+    [shipping_fee] => 202000
+    [Startdatetime] => 2025-05-25T07:06
+    [Enddatetime] => 2025-06-12T13:10
+    [payment_method] => Paypal
+    [auction_status] => Suspended
+)
+Array
+(
+)
+Array
+(
+    [Auction_title] => jygjygj
+    [Artist_name] => jygjgyj
+    [Date_release] => 2025-03-18
+    [Description] => jygjygjyg
+    [Category_id] => 4
+    [Subcategory_id] => 3
+    [Medium_id] => 6
+    [Style_id] => 4
+    [Material_id] => 4
+    [Orientation_id] => 1
+    [Size_id] => 3
+    [Canvas_id] => 2
+    [Starting_bid] => 14447.01
+    [Highest_bid] => 1352525.01
+    [Ship_id] => 500
+    [Startdate] => 2025-05-25T22:09
+    [enddate] => 2025-07-11T10:10
+    [Time_left] => 4017660000
+    [Current_highestbid] => 14447.01
+    [AuctionStatus_id] => 1
+)
+Array
+(
+    [Auction_title] => regergerg
+    [Artist_name] => gergergerg
+    [Date_release] => 2025-04-08
+    [Description] => gregerg
+    [Category_id] => 4
+    [Subcategory_id] => 2
+    [Medium_id] => 2
+    [Style_id] => 4
+    [Material_id] => 4
+    [Orientation_id] => 2
+    [Size_id] => 2
+    [Canvas_id] => 4
+    [Starting_bid] => 142.01
+    [Highest_bid] => 50001.01
+    [Ship_id] => 201.01
+    [Startdate] => 2025-05-09T14:13
+    [enddate] => 2025-06-18T22:13
+    [Time_left] => 3484800000
+    [Current_highestbid] => 142.01
+    [AuctionStatus_id] => 1
+)
+Array
+(
+    [Auction_title] => regergerg
+    [Artist_name] => gergergerg
+    [Date_release] => 2025-04-08
+    [Description] => gregerg
+    [Category_id] => 4
+    [Subcategory_id] => 2
+    [Medium_id] => 2
+    [Style_id] => 4
+    [Material_id] => 4
+    [Orientation_id] => 2
+    [Size_id] => 2
+    [Canvas_id] => 4
+    [Starting_bid] => 142.01
+    [Highest_bid] => 50001.01
+    [Ship_id] => 201.01
+    [Startdate] => 2025-05-09T14:13
+    [enddate] => 2025-06-18T22:13
+    [Time_left] => 3484800000
+    [Current_highestbid] => 142.01
+    [AuctionStatus_id] => 1
+)
+Array
+(
+    [Auction_title] => gesgsg
+    [Artist_name] => gesgseg
+    [Date_release] => 2025-03-26
+    [Description] => gesgesg
+    [Category_id] => 4
+    [Subcategory_id] => 3
+    [Medium_id] => 4
+    [Style_id] => 6
+    [Material_id] => 5
+    [Orientation_id] => 2
+    [Size_id] => 3
+    [Canvas_id] => 5
+    [Starting_bid] => 1001.01
+    [Highest_bid] => 50001.01
+    [Ship_id] => 201.01
+    [Startdate] => 2025-05-26T22:21
+    [enddate] => 2025-07-03T22:22
+    [Time_left] => 3283260000
+    [Current_highestbid] => 1001.01
+    [AuctionStatus_id] => 1
+)
+Array
+(
+    [Auction_title] => fesfesf
+    [Artist_name] => efsfesf
+    [Date_release] => 2025-03-18
+    [Description] => fesfsefes
+    [Category_id] => 4
+    [Subcategory_id] => 2
+    [Medium_id] => 5
+    [Style_id] => 3
+    [Material_id] => 3
+    [Orientation_id] => 2
+    [Size_id] => 3
+    [Canvas_id] => 5
+    [Starting_bid] => 201.01
+    [Highest_bid] => 5000
+    [Ship_id] => 101.01
+    [Startdate] => 2025-05-26T22:30
+    [enddate] => 2025-07-09T22:30
+    [Time_left] => 3801600000
+    [Current_highestbid] => 201.01
+    [AuctionStatus_id] => 1
+)
+Array
+(
+    [Auction_title] => gsegsgesg
+    [Artist_name] => gesgseg
+    [Date_release] => 2025-02-28
+    [Description] => gesgseges
+    [Category_id] => 1
+    [Subcategory_id] => 1
+    [Medium_id] => 4
+    [Style_id] => 4
+    [Material_id] => 2
+    [Orientation_id] => 2
+    [Size_id] => 5
+    [Canvas_id] => 3
+    [Starting_bid] => 201.01
+    [Highest_bid] => 5001.01
+    [Ship_id] => 1
+    [Startdate] => 2025-05-26T10:58
+    [enddate] => 2025-06-18T15:55
+    [Time_left] => 2005020000
+    [Current_highestbid] => 201.01
+    [AuctionStatus_id] => 1
+)
+Array
+(
+    [Auction_title] => kuan
+    [Artist_name] => dwadwad
+    [Date_release] => 2025-04-16
+    [Description] => dwada
+    [Category_id] => 1
+    [Subcategory_id] => 1
+    [Medium_id] => 4
+    [Style_id] => 6
+    [Material_id] => 4
+    [Orientation_id] => 3
+    [Size_id] => 4
+    [Canvas_id] => 7
+    [Starting_bid] => 201.01
+    [Highest_bid] => 5001.01
+    [Ship_id] => 2
+    [Shipping_Fee] => 101.01
+    [Startdate] => 2025-05-26T23:18
+    [enddate] => 2025-05-27T17:14
+    [Time_left] => 64560000
+    [Current_highestbid] => 201.01
+    [AuctionStatus_id] => 1
+)
+Array
+(
+    [Auction_title] => Two figures
+    [Artist_name] => what
+    [Date_release] => 2025-04-09
+    [Description] => whatwhatwhat
+    [Category_id] => 1
+    [Subcategory_id] => 1
+    [Medium_id] => 8
+    [Style_id] => 4
+    [Material_id] => 2
+    [Orientation_id] => 1
+    [Size_id] => 1
+    [Canvas_id] => 4
+    [Starting_bid] => 101.01
+    [Highest_bid] => 5001.01
+    [Ship_id] => 1
+    [Shipping_Fee] => 30.01
+    [Startdate] => 2025-05-26T23:24
+    [enddate] => 2025-05-28T11:24
+    [Time_left] => 129600000
+    [Current_highestbid] => 101.01
+    [AuctionStatus_id] => 1
+)
+Array
+(
+    [Auction_title] => Kuan
+    [Artist_name] => qwerty
+    [Date_release] => 2025-04-18
+    [Description] => qwerty
+    [Category_id] => 2
+    [Subcategory_id] => 2
+    [Medium_id] => 6
+    [Style_id] => 7
+    [Material_id] => 4
+    [Orientation_id] => 1
+    [Size_id] => 5
+    [Canvas_id] => 1
+    [Starting_bid] => 4001.01
+    [Highest_bid] => 100001.01
+    [Ship_id] => 1
+    [Shipping_Fee] => 2001.01
+    [Startdate] => 2025-05-28T23:30
+    [enddate] => 2025-05-30T17:27
+    [Time_left] => 151020000
+    [Current_highestbid] => 4001.01
+    [AuctionStatus_id] => 1
+)
+Array
+(
+    [Auction_title] => Two Figures
+    [Artist_name] => true
+    [Date_release] => 2025-03-22
+    [Description] => true
+    [Category_id] => 4
+    [Subcategory_id] => 3
+    [Medium_id] => 13
+    [Style_id] => 13
+    [Material_id] => 4
+    [Orientation_id] => 3
+    [Size_id] => 6
+    [Canvas_id] => 7
+    [Starting_bid] => 201.01
+    [Highest_bid] => 501.01
+    [Ship_id] => 1
+    [Shipping_Fee] => 101.01
+    [Startdate] => 2025-05-30T23:35
+    [enddate] => 2025-06-08T14:33
+    [Time_left] => 745080000
+    [Current_highestbid] => 201.01
+    [AuctionStatus_id] => 1
+)
+Array
+(
+    [Auction_title] => major
+    [Artist_name] => minormajor
+    [Date_release] => 2019-07-18
+    [Description] => weakweak
+    [Category_id] => 1
+    [Subcategory_id] => 1
+    [Medium_id] => 3
+    [Style_id] => 6
+    [Material_id] => 2
+    [Orientation_id] => 3
+    [Size_id] => 3
+    [Canvas_id] => 5
+    [Starting_bid] => 101.01
+    [Highest_bid] => 200001.01
+    [Ship_id] => 2
+    [Shipping_Fee] => 51.01
+    [Startdate] => 2025-05-27T23:58
+    [enddate] => 2025-05-31T15:55
+    [Time_left] => 316620000
+    [Current_highestbid] => 101.01
+    [AuctionStatus_id] => 1
+)
+Array
+(
+    [Auction_title] => fawfwafwaf
+    [Artist_name] => fwafawfawf
+    [Date_release] => 2025-04-16
+    [Description] => fwafawf
+    [Category_id] => 1
+    [Subcategory_id] => 1
+    [Medium_id] => 4
+    [Style_id] => 7
+    [Material_id] => 3
+    [Orientation_id] => 2
+    [Size_id] => 5
+    [Canvas_id] => 7
+    [Starting_bid] => 201.01
+    [Highest_bid] => 501.01
+    [Ship_id] => 2
+    [Shipping_Fee] => 51.01
+    [Startdate] => 2025-05-27T01:14
+    [enddate] => 2025-06-04T06:13
+    [Time_left] => 709140000
+    [Current_highestbid] => 201.01
+    [AuctionStatus_id] => 1
+)
+register.php called
+POST: Array
+(
+)
+
+Array
+(
+    [Auction_title] => Okay
+    [Artist_name] => Luke
+    [Date_release] => 2025-03-19
+    [Description] => OKAYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY
+    [Category_id] => 1
+    [Subcategory_id] => 1
+    [Medium_id] => 5
+    [Style_id] => 8
+    [Material_id] => 5
+    [Orientation_id] => 2
+    [Size_id] => 6
+    [Canvas_id] => 4
+    [Starting_bid] => 201.01
+    [Highest_bid] => 10001.01
+    [Ship_id] => 2
+    [Shipping_Fee] => 301.01
+    [Startdate] => 2025-02-19T00:33
+    [enddate] => 2025-05-28T08:35
+    [Time_left] => 8496120000
+    [Current_highestbid] => 201.01
+    [AuctionStatus_id] => 1
+)

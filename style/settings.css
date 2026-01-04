@@ -1,0 +1,488 @@
+@import 'search.css';
+
+*
+{
+  margin: 0%;
+  padding: 0%;
+}
+#settings
+{
+    font-weight: bold;
+    font-size: 18px;
+}
+#personal-info
+{
+    transform: scale(1.4);
+}
+.info_container
+{
+    max-width: 100%;   
+    display: flex;
+    position: absolute;
+    height: auto;
+    height: 85px;
+    width: 84.6%;   
+    left: 208px;
+    top: 110px;
+    background: #ffffff;
+    box-shadow: 0px 5px 3px rgba(0, 0, 0, 0.25);
+}
+.topbar 
+{
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    padding: 10px 20px; 
+}
+  
+.search-bar 
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 16px;
+    gap: 8px;
+    
+    width: 662px;
+    height: 26px;
+    top: 144px;
+    
+    background: linear-gradient(0deg, #FFFFFF, #FFFFFF), #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 2px 5px 1px rgba(0, 0, 0, 0.14);
+    border-radius: 9999px;
+    margin-right: 90px;
+}
+  
+.icons
+{
+    display: flex;
+    align-items: center;
+    gap: 90px;
+}
+  
+.icon 
+{
+    margin-top: 9px;
+    width: 40px;
+    height: 40px;
+    gap: 90px;
+    
+}
+.icon-link 
+{
+    display: inline-block;
+    gap: 90px;
+    transition: transform 0.2s ease;
+}
+  
+.icon-link:hover 
+{
+    transform: scale(1.2);
+}
+.info-box 
+{
+    margin: auto;
+    text-align: center;
+}
+.picture img
+{
+    margin-top: 20px;
+    position:relative;
+    width: 123px;
+    height: 123px;
+    border-radius:400px;    
+    filter: drop-shadow(0px 5px 4px rgba(0, 0, 0, 0.744));
+
+}
+.profile-name
+{
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 600px;
+    
+}
+ .user-container 
+ {
+    width: 181px;
+    max-width: 100%;
+    height: 73rem;
+    padding: 10px;
+    border-radius: 5px;
+    font-family: "Roboto Flex", sans-serif;
+    font-size: 14px;
+    background-color: #fff;
+    box-shadow: 4px 0px 4px rgba(0, 0, 0, 0.25);
+}
+
+ .userDashboard
+{
+    margin-top: 6px;
+    background: #FFFFFF;
+    box-shadow: 4px 0px 4px rgba(0, 0, 0,0.25);
+}
+.user-container 
+{
+    padding: 10px;
+    border-radius: 5px;
+    font-family: "Roboto Flex", sans-serif;
+    font-size: 14px;
+    background-color: #fff;
+}
+#bio-display
+{
+    padding: 5%;
+    border-radius: 10px;
+    border: 1px rgba(0, 0, 0, 0.333) solid;
+    resize: none;
+    width: 83%;
+    height: 60px;
+    margin: 15px 5px auto;
+    box-shadow: 4px 0px 4px rgba(0, 0, 0,0.25);
+    font-size: 18px;
+    font-family: "Roboto Flex", sans-serif;
+}   
+.setting-bio textarea {
+    width: 100%;
+    height: 150px;
+    resize: none; /* Disable resizing */
+    overflow-y: auto; /* Add vertical scroll bar */
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Style for the character counter */
+.char-counter {
+    text-align: right;
+    font-size: 14px;
+    color: #555;
+    margin-top: 5px;
+}
+.my-bid
+{
+    margin-top: 10px;
+    font-size: 27px;
+    font-weight: 600;
+    text-align: center;
+}
+.MyBid a
+{
+    display: flex;
+    position: relative;
+    margin-top: 20px;
+    text-decoration: none;
+    font-size: 18px;
+    color: black;
+    margin-left: 20px;
+    gap: 10px;
+   
+}
+.icon-bid
+{
+    width: 30px;
+}
+
+ a:hover
+{
+    color: green;
+}
+
+/* ------------- */
+
+.information
+{
+    position: absolute;
+    max-width: 100%;
+    height: 85px;
+    top: 200px;
+    display: flex
+;
+    text-wrap: wrap;
+}
+.information-container
+{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 15px;
+    margin: auto;
+    position: relative;
+    margin-left: 200px;
+    width: 84%;
+    overflow: hidden;
+
+}
+.information-boxf
+{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: center;
+    width: 100%;
+}
+.personal-information
+{ 
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 40px;             
+    width: 1050px;
+    height: 400px;
+
+    padding: 20px;
+    margin: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.298);
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0px 5px 5px 0px rgba(0, 0, 0, 0.396); 
+}
+.profile-picture-container {
+    position: relative;
+    width: fit-content;
+    height: fit-content;
+
+    
+  }
+  
+  .profile-img {
+    border: 10px  #464f4630;
+    width: 245px;
+    height: 234px;
+    border-radius: 120px;
+}
+  
+  .upload-input {
+    display: none;
+  }
+  
+  .camera-icon-label {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    border-radius: 50%;
+    padding: 6px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+  }
+  
+  .camera-icon-label:hover {
+    transform: scale(1.1);
+  }
+  
+  .camera-icon {
+    width: 43px;
+    height: 43px;
+  }
+.info
+{
+    align-items: center;
+}
+.info-fill
+{
+    margin: 0;
+}
+#username, #fname, #lname, #sex, #age, #dob, #email, #phone_number
+{
+    width: 250px;
+    height: 30px;   
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ----------- */
+
+.input-forms
+{   
+   display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    width: 100%;
+    font-size: 20px;
+    color: rgb(37, 36, 36);
+}
+.input-forms label
+{
+    position: relative;
+    width: 120px;
+    text-align: left;
+    margin-right: 15px;
+    margin-bottom: 10px;
+}
+.input-forms input
+{
+    height: 30px;
+    padding: 2px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.setting-bio
+{
+    top: 12%;
+    right: 6%;
+    position: absolute;
+}
+.setting-bio textarea
+{
+    width: 90%;
+    height: 197px;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 20px;
+    border: 1px solid;
+    resize: none    
+    
+}
+.change-information
+{
+    position: absolute;
+    justify-content: right; 
+    right: 8%;
+    top:80%;
+}
+.change-button
+{
+    width: 30px;
+    height: 30px;
+    border: none;
+   
+}
+
+
+/* --------- */
+
+
+.hidden-input {
+    align-items: center;
+    border: 1px ;
+    background-color: transparent;
+    outline: none;
+    font-size: 16px;
+    width: 100%;
+    padding: 4px 0;
+}
+
+.hidden-input[disabled] {
+    color: #000;
+    background-color: transparent;
+    border: none;
+    cursor: default;
+}
+
+/* Optional: Hide the Save button by default */
+#save-button {
+    display: none;
+    margin-top: -5px;
+    margin-left: -2%;
+    width: 231%;
+    height: 41px;
+    border-radius: 10px;
+    border: 1px rgba(0, 0, 0, 0.333) solid;
+}
+.address
+{ 
+  
+    display: flex;
+    gap: 40px;             
+    width: 1050px;
+    height: 400px;
+
+    padding: 20px;
+    margin: 25px;
+    border: 1px solid rgba(0, 0, 0, 0.298);
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0px 5px 5px 0px rgba(0, 0, 0, 0.396); 
+}
+
+
+/* ------------- */
+
+.address-information h2
+{
+    width: 100%;
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+.address-form
+{
+    margin-top: 20px;
+    margin-left: 100px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    width: 100%;
+}
+.address-form label
+{
+    width: 250px;
+    text-align: left;
+    margin-right: 10px;
+    font-size: 24px;
+    line-height: 1.5;
+}
+.change-address
+{
+    position: absolute;
+    justify-content: right; 
+    right: 10%;
+    top:85%;
+
+}
+#address-edit-button
+{
+    width: 30px;
+    height: 30px;
+    border: none;  
+}
+#save-address-button
+{
+    margin-top: -5px;
+    margin-left: -2%;
+    width: 231%;
+    height: 41px;
+    border-radius: 10px;
+    border: 1px rgba(0, 0, 0, 0.333) solid;
+}
+.logout-container
+{
+    width: 100%;
+
+}
+.logout-button
+{
+    text-decoration: none;
+    font-size: 20px;
+    color: rgb(236, 236, 236);
+    font-weight: 700;
+}
+.logout-button:hover
+{
+    color: #FFFFFF;
+}
+
+.logout-box
+{
+    width: 16%;
+    height: 50px;
+    background-color: #38C838;
+    border-radius: 10px;
+    box-shadow: 0px 5px 5px 0px rgba(0, 0, 0, 0.396); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 81%;
+}
+.logout-box:hover
+{
+ background-color: #06cc06;
+}

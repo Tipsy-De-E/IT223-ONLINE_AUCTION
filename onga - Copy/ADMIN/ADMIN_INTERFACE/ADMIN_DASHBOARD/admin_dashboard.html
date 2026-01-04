@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../ADMIN_INTERFACE/HEADER/header.css">
+  <!-- ----------------------------------- -->
+  <link rel="stylesheet" href="../ADMIN_DASHBOARD/admin_dashboard.css">
+  <!-- ----------------------------------- -->
+  <link rel="stylesheet" href="../../AUCTION/admin_auction.css">
+  <!-- ----------------------------------- -->
+  <link rel="stylesheet" href="../../CATEGORY/admin_category.css">
+  <!-- ----------------------------------- -->
+  <link rel="stylesheet" href="../../USERS/admin_user.css">
+  <!-- ----------------------------------- -->
+  <link rel="stylesheet" href="../../PAYMENT/admin_payment.css">
+  <!-- ----------------------------------- -->
+  <link rel="stylesheet" href="../../STATISTICS/admin_statistics.css">
+  <!-- ----------------------------------- -->
+  <link rel="stylesheet" href="">
+  <!-- ----------------------------------- -->
+  <link rel="stylesheet" href="../../SETTINGS/admin_settings.css">
+  <!-- ----------------------------------- -->
+  <link rel="stylesheet" href="../../HELP/admin_help.css">
+  <!-- ----------------------------------- -->
+
+
+  <title>Admin Dashboard</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amaranth:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+  <style>
+    .section {
+      display: none;
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    .features a {
+      cursor: pointer;
+    }
+
+    .main {
+      display: flex;
+      width: 0;
+      height: 0;
+    }
+  </style>
+  
+</head>
+
+<body>
+  <script src="../../AUCTION/auction.js"></script>
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header_margin-section">
+      <div class="header_container">
+        <div class="header_Logo">
+          <img src="../../ICONS/LOGO.png" alt="logo" />
+          <div class="header_text">
+            <h2>THE KLAS</h2>
+            <p class="tagline">Keeping Legendary Art Seeker's Dreams!</p>
+            <p class="subtext">Art Online Auction</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+    <div class="main_margin-section">
+      <div class="main_container">
+        <div class="main_header">
+          <div class="info_container">
+            <div class="topbar">
+              <input type="text" class="search-bar" placeholder="Search..." />
+              <div class="icons">
+                <a href="" class="icon-link" title="Notifications">
+                  <img src="../../ICONS/notification.png" alt="Notifications" class="icon" id="notification" />
+                </a>
+                <a href="" class="icon-link">
+                  <img src="../../ICONS/messages.jpg" alt="Messages" class="icon" id="logout" />
+                </a>
+                <a href="" class="logout-button"><span>Log Out</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="admin_dashboard">
+            <div class="admin-container">
+              <div class="info-box">
+                <div class="picture">
+                  <img id="profile-img" src="../../ICONS/profile.webp" alt="Profile" class="profile-img" />
+                </div>
+                <p class="profile-name"><b>LukiChie Cabales</b></p>
+                <hr class="line" />
+                <hr class="line" />
+                <hr class="line" />
+              </div>
+
+              <!-- Navigation Links -->
+              <div class="features-selection">
+                <div class="features_container">
+                  <div class="features_content">
+                    <a href="admin_dashboard.html" class="features">
+                      <img class="feature-icon" src="../../ICONS/dashboard.png" alt="" /><span>Dashboard</span>
+                    </a>
+                    <a href="../../AUCTION/admin_auctionn.html" class="features">
+                      <img class="feature-icon" src="../../ICONS/auction.jpg" alt="" /><span>Auction</span>
+                    </a>
+                    <a href="admin_category.html" class="features">
+                      <img class="feature-icon" src="../../ICONS/category.jpg" alt="" /><span>Category </span>
+                    </a>
+                    <a href="../../USERS/admin_user.html" class="features">
+                      <img class="feature-icon" src="../../ICONS/user.jpg" alt="" /><span>User</span>
+                    </a>
+                    <a href="admin_payment.html" class="features">
+                      <img class="feature-icon" src="../../ICONS/payment.jpg" alt="" /><span>Payment</span>
+                    </a>
+                    <a href="admin_statistics.html" class="features">
+                      <img class="feature-icon" src="../../ICONS/statistics.png" alt="" /><span>Statistics</span>
+                    </a>
+                    <a href="admin_report.html" class="features">
+                      <img class="feature-icon" src="../../ICONS/report.jpg" alt="" /><span>Report</span>
+                    </a>
+                    <hr class="line" />
+                    <hr class="line" />
+                    <hr class="line" />
+                    <a href="admin_settings.html" class="features">
+                      <img class="feature-icon" src="../../ICONS/settings.png" alt="" /><span>Settings</span>
+                    </a>
+                    <a href="admin_help.html" class="features">
+                      <img class="feature-icon" src="../../ICONS/help.png" alt="" /><span>Help</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="selection_features">
+            <div class="container_features">
+              <div class="content_features">
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sections -->
+
+  <div id="dashboard" class="section active">
+    <div class="activity">
+      <div class="activity_container">
+        <div class="activity_content">
+          <p class="first">
+            <b>Hi, <span class="Name">Name</span></b>
+          </p>
+          <p class="second">
+            Welcome back to <span class="page-title">THE KLAS</span> Dashboard!
+          </p>
+
+          <!-- Dashboard Metrics -->
+          <div class="total_records">
+            <div class="bids_summary">
+              <div class="summary_header">
+                <span class="_header">Revenue</span>
+                <span class="_header active">Total Active Auctions</span>
+                <span class="_header">Total Items Sold</span>
+                <span class="_header">Active Users</span>
+              </div>
+
+              <div class="summary_container">
+                <div class="summary_box" id="revenue">
+                  <div class="summary_salary">
+                    <span id="revenue_value">Php 0</span>
+                  </div>
+                </div>
+                <div class="active_auction">
+                  <div class="summary_box" id="total_active">
+                    <span id="active_auctions">0</span>
+                  </div>
+                </div>
+                <div class="sold">
+                  <div class="summary_box" id="total_sold">
+                    <span id="items_sold">0</span>
+                  </div>
+                </div>
+                <div class="active_users">
+                  <div class="summary_box" id="user_active">
+                    <span id="active_users">0</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Statistics and Recent Activity -->
+    <div class="main_summary">
+      <div class="summary_content">
+        <div class="stats">
+          <div class="statistics_summary">
+            <canvas id="statistics_chart"></canvas>
+          </div>
+        </div>
+        <div class="contentrecents">
+          <div class="recent_content">
+            <h3>Recent Activity</h3>
+            <div id="recent_activity">
+              <!-- Recent activity will be dynamically inserted here -->
+            </div>
+          </div>
+        </div>
+        <div class="bidrecents">
+          <div class="recent_bid">
+            <h3>Top Sellers</h3>
+            <div id="top_sellers">
+              <!-- Top sellers will be dynamically inserted here -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <!-- HIDING THOSE NAVIGATIONS -->
+  <script>
+    function showSection(sectionId) {
+      // Hide all sections
+      const sections = document.querySelectorAll('.section');
+      sections.forEach(section => section.classList.remove('active'));
+
+      // Show the selected section
+      document.getElementById(sectionId).classList.add('active');
+    }
+  </script>
+
+  <script src="./functions/admin_category.js"></script>
+
+  <!-- SPECIFYING || FOR THE SETTINGS  -->
+  <script src="./functions/admin_settings.js"></script>
+
+
+
+  <script src="../../STATISTICS/admin_statistics.js"></script>
+  <script src="../../STATISTICS/APIs.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="../../STATISTICS/mockData.js"></script>
+
+
+</body>
+
+</html>

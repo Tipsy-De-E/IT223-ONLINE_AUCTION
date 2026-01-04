@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTER</title>
+    <link rel="stylesheet" href="/KLAS/src/css/login.css">
+</head>
+<body>
+    <div class="main">
+        <div class="main_container">
+            <h1>REGISTRATION FORM</h1>
+            <div class="main-container_margin-section">
+                <div class="main_content">
+                    <div class="image">
+                        <img src="./IMG/kericature.png" alt="error">
+                    </div>
+                <div class="input-types">
+                        <form class="container" action="welcome.html"> 
+                        <!---TEXT--->
+                            <input class="fname" type="text" placeholder="  First Name"    required>
+                            <input class="lname" type="text" placeholder="  Last Name" required>
+                            <br><br>
+                        <!---EMAIL--->
+                            <input type="email" placeholder="  Email" name="email" id="email" required>
+                        <!---DATE--->
+                            <input class="date" type="datetime-local" > 
+                            <br><br>    
+                        <!---PASSWORD--->
+                            <input type="password" placeholder="  Password" name="password" id="password" required> 
+                         <!---NUMBER--->
+                            <input type="number" id="number" placeholder="How many is your EX?" required>
+                                <br><br> 
+                         <!---RADIO--->
+                            <div class="status-container">
+                                <span class="label">Status      |  </span>
+                                    <label><input id="status" type="radio" name="status" value="Male"> Single</label>
+                                    <label><input id="status" type="radio" name="status" value="Female"> Taken</label>
+                                    <label><input id="status" type="radio" name="status" value="Gay"> Ghosted</label>
+                                    <label><input id="status" type="radio" name="status" value="Bisexual"> Talking Stage</label>
+                            </div><br><hr>
+
+                        <div class="ano-container">   
+                         <!---FILE--->
+                         <span class="label">Upload Your Toon-Tastic      |</span>
+                            <input type="file" id="file" name="myfile" multiple> 
+                        </div><hr><br>
+
+                         <!---TEXT AREA--->
+                            <textarea name="" id="message" placeholder="Any Last Word?"></textarea><br> 
+                            
+                        <!---CHECKBOX--->
+                        <div class="checkbox">
+                            <input type="checkbox" id="confirmation" name="confirmation" required >
+                            <label class="labels" for="confirmation">I have realize and accept the truth that our paths no longer intertwine as life partners. Yet, from afar, I will still whisper to the wind, hoping it carries you toward the dreams we once built together.</label>
+                        </div>
+
+                        <!---IMAGE--->
+                        <!--<input type="image" src="IMG/favicon-32x32.png" id="image" alt="error" width="48" height="48">-->
+
+                        
+                        <!---<input type="submit">-->
+                        
+                        <!---BUTTON IMAGE SUBMIT--->  
+                           <input id="submit" type="image" src="./IMG/butonsubmit.png" alt="Click Here" > 
+                        <!--<button id="submit"> SUBMIT</button><br><br>-->
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>

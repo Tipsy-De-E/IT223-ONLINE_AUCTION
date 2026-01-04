@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../ADMIN_INTERFACE/HEADER/header.css">
+  <!-- ----------------------------------- -->
+  <link rel="stylesheet" href="../ADMIN_INTERFACE/ADMIN_DASHBOARD/admin_dashboard.css">
+  <!-- ----------------------------------- -->
+  <!-- ----------------------------------- -->
+  <!-- ----------------------------------- -->
+  <link rel="stylesheet" href="../PAYMENT/admin_payment.css">
+ 
+  <!-- ----------------------------------- -->
+
+
+
+  <title>Admin Dashboard</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amaranth:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+  <style>
+    .section {
+      display: none;
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    .features a {
+      cursor: pointer;
+    }
+
+    .main {
+      display: flex;
+      width: 0;
+      height: 0;
+    }
+
+    .viewpaymentadmin {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      overflow: auto;
+    }
+  </style>
+  
+</head>
+
+<body>
+  <script src="../../AUCTION/auction.js"></script>
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header_margin-section">
+      <div class="header_container">
+        <div class="header_Logo">
+          <img src="../../ICONS/LOGO.png" alt="logo" />
+          <div class="header_text">
+            <h2>THE KLAS</h2>
+            <p class="tagline">Keeping Legendary Art Seeker's Dreams!</p>
+            <p class="subtext">Art Online Auction</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+    <div class="main_margin-section">
+      <div class="main_container">
+        <div class="main_header">
+          <div class="info_container">
+            <div class="topbar">
+              <input type="text" class="search-bar" placeholder="Search..." />
+              <div class="icons">
+                <a href="" class="icon-link" title="Notifications">
+                  <img src="../ICONS/notification.png" alt="Notifications" class="icon" id="notification" />
+                </a>
+                <a href="" class="icon-link">
+                  <img src="../ICONS/messages.jpg" alt="Messages" class="icon" id="logout" />
+                </a>
+                <a href="" class="logout-button"><span>Log Out</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="admin_dashboard">
+            <div class="admin-container">
+              <div class="info-box">
+                <div class="picture">
+                  <img id="profile-img" src="../ICONS/profile.webp" alt="Profile" class="profile-img" />
+                </div>
+                <p class="profile-name"><b>LukiChie Cabales</b></p>
+                <hr class="line" />
+                <hr class="line" />
+                <hr class="line" />
+              </div>
+
+              <!-- Navigation Links -->
+              <div class="features-selection">
+                <div class="features_container">
+                  <div class="features_content">
+                    <a href="admin_dashboard.html" class="features">
+                      <img class="feature-icon" src="../ICONS/dashboard.png" alt="" /><span>Dashboard</span>
+                    </a>
+                    <a href="../../AUCTION/admin_auctionn.html" class="features">
+                      <img class="feature-icon" src="../ICONS/auction.jpg" alt="" /><span>Auction</span>
+                    </a>
+                    <a href="admin_category.html" class="features">
+                      <img class="feature-icon" src="../ICONS/category.jpg" alt="" /><span>Category </span>
+                    </a>
+                    <a href="../../USERS/admin_user.html" class="features">
+                      <img class="feature-icon" src="../ICONS/user.jpg" alt="" /><span>User</span>
+                    </a>
+                    <a href="admin_payment.html" class="features">
+                      <img class="feature-icon" src="../ICONS/payment.jpg" alt="" /><span>Payment</span>
+                    </a>
+                    <a href="admin_statistics.html" class="features">
+                      <img class="feature-icon" src="../ICONS/statistics.png" alt="" /><span>Statistics</span>
+                    </a>
+                    <a href="admin_report.html" class="features">
+                      <img class="feature-icon" src="../ICONS/report.jpg" alt="" /><span>Report</span>
+                    </a>
+                    <hr class="line" />
+                    <hr class="line" />
+                    <hr class="line" />
+                    <a href="admin_settings.html" class="features">
+                      <img class="feature-icon" src="../ICONS/settings.png" alt="" /><span>Settings</span>
+                    </a>
+                    <a href="admin_help.html" class="features">
+                      <img class="feature-icon" src="../ICONS/help.png" alt="" /><span>Help</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="selection_features">
+            <div class="container_features">
+              <div class="content_features">
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sections -->
+
+
+  <!-- ADMIN PAYMENTS -->
+  <div id="payment" class="section active">
+    <div class="payment_header">
+      <b>
+        <h1>Payment Management</h1>
+      </b>
+    </div>
+    <div class="topbar_container-payment">
+      <input type="text" class="admin-search-bar-payment" placeholder="Search..." />
+      <div class="payment-filters">
+        <select class="payment-sort">
+          <option>Newest</option>
+          <option>Oldest</option>
+        </select>
+        <select class="payment-role-filter">
+          <option>All</option>
+          <option>Customer</option>
+          <option>Admin</option>
+        </select>
+      </div>
+    </div>
+    <div class="admin_payment-container">
+      <div class="admin_payment-content">
+        <div class="payment_data">
+          <table class="auction-table">
+            <thead class="auction-thead">
+              <tr>
+                <th>Name</th>
+                <th>Item</th>
+                <th>Date</th>
+                <th>ShipID</th>
+                <th>Total</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody class="auction-tbody">
+              <tr>
+                <td>John Doe</td>
+                <td>Colorpool</td>
+                <td>00/00/00</td>
+                <td>#1245534</td>
+                <td>Php 000.00</td>
+                <td><span class="status-text status-active">Active</span></td>
+                <td class="columngap-icon">
+                  <a href="#"><img src="../ICONS/refund.png" alt="Pay" title="Pay"></a>
+                  <a href="#"><img src="../ICONS/view.png" alt="View" title="View"></a>
+                  <a href="#"><img src="../ICONS/trash.png" alt="Delete" title="Delete"></a>
+                </td>
+              </tr>
+              <tr>
+                <td>John Doe</td>
+                <td>Colorpool</td>
+                <td>00/00/00</td>
+                <td>#1245534</td>
+                <td>Php 000.00</td>
+                <td><span class="status-text status-pending">Pending</span></td>
+                <td class="columngap-icon">
+                  <a href="#"><img src="../ICONS/refund.png" alt="Pay" title="Pay"></a>
+                  <a href="#"><img src="../ICONS/view.png" alt="View" title="View"></a>
+                  <a href="#"><img src="../ICONS/trash.png" alt="Delete" title="Delete"></a>
+                </td>
+              </tr>
+              <tr>
+                <td>John Doe</td>
+                <td>Colorpool</td>
+                <td>00/00/00</td>
+                <td>#1245534</td>
+                <td>Php 000.00</td>
+                <td><span class="status-text status-suspended">Suspended</span></td>
+                <td class="columngap-icon">
+                  <a href="#"><img src="../ICONS/refund.png" alt="Pay" title="Pay"></a>
+                  <a href="#"><img src="../ICONS/view.png" alt="View" title="View"></a>
+                  <a href="#"><img src="../ICONS/trash.png" alt="Delete" title="Delete"></a>
+                </td>
+              </tr>
+              <tr>
+                <td>John Doe</td>
+                <td>Colorpool</td>
+                <td>00/00/00</td>
+                <td>#1245534</td>
+                <td>Php 000.00</td>
+                <td><span class="status-text status-completed">Completed</span></td>
+                <td class="columngap-icon">
+                  <a href="#"><img src="../ICONS/refund.png" alt="Pay" title="Pay"></a>
+                  <a href="#"><img src="../ICONS/view.png" alt="View" title="View"></a>
+                  <a href="#"><img src="../ICONS/trash.png" alt="Delete" title="Delete"></a>
+                </td>
+              </tr>
+              <tr>
+                <td>John Doe</td>
+                <td>Colorpool</td>
+                <td>00/00/00</td>
+                <td>#1245534</td>
+                <td>Php 000.00</td>
+                <td><span class="status-text status-pending">Pending</span></td>
+                <td class="columngap-icon">
+                  <a href="#"><img src="../ICONS/refund.png" alt="Pay" title="Pay"></a>
+                  <a href="#"><img src="../ICONS/view.png" alt="View" title="View"></a>
+                  <a href="#"><img src="../ICONS/trash.png" alt="Delete" title="Delete"></a>
+                </td>
+              </tr>
+              <tr>
+                <td>John Doe</td>
+                <td>Colorpool</td>
+                <td>00/00/00</td>
+                <td>#1245534</td>
+                <td>Php 000.00</td>
+                <td><span class="status-text status-failed">Failed</span></td>
+                <td class="columngap-icon">
+                  <a href="#"><img src="../ICONS/refund.png" alt="Pay" title="Pay"></a>
+                  <a href="#"><img src="../ICONS/view.png" alt="View" title="View"></a>
+                  <a href="#"><img src="../ICONS/trash.png" alt="Delete" title="Delete"></a>
+                </td>
+              </tr>
+              <tr>
+                <td>John Doe</td>
+                <td>Colorpool</td>
+                <td>00/00/00</td>
+                <td>#1245534</td>
+                <td>Php 000.00</td>
+                <td><span class="status-text status-completed">Completed</span></td>
+                <td class="columngap-icon">
+                  <a href="#"><img src="../ICONS/refund.png" alt="Pay" title="Pay"></a>
+                  <a href="#"><img src="../ICONS/view.png" alt="View" title="View"></a>
+                  <a href="#"><img src="../ICONS/trash.png" alt="Delete" title="Delete"></a>
+                </td>
+              </tr>
+              <tr>
+                <td>John Doe</td>
+                <td>Colorpool</td>
+                <td>00/00/00</td>
+                <td>#1245534</td>
+                <td>Php 000.00</td>
+                <td><span class="status-text status-failed">Failed</span></td>
+                <td class="columngap-icon">
+                  <a href="#"><img src="../ICONS/refund.png" alt="Pay" title="Pay"></a>
+                  <a href="#"><img src="../ICONS/view.png" alt="View" title="View"></a>
+                  <a href="#"><img src="../ICONS/trash.png" alt="Delete" title="Delete"></a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="paymenttable-navigate">
+        <div class="paymentpage-indicator">
+          <p>Showing 1 out of 4 Entries</p>
+        </div>
+        <div class="paymenttable-navigatetext">
+          <span>Previous</span>
+        </div>
+        <div class="paymenttable-navigatetext">
+          <span>Next</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <!-- MODALS PAYMENTS -->
+<div id="viewpaymentModal" class="viewpaymentadmin">
+  <div class="payment-content">
+    <div class="modaltitle">
+      <h1>View Payment Details</h1>
+      <span class="close-modal">&times;</span>
+    </div>
+    <div class="paymentallcontainer">
+      <div class="layer1modal">
+        <div class="modalimage-container">
+          <div class="imagecontent">
+            <img src="../../../ADMIN/ICONS/Images example.png" class="image-auction">
+          </div>
+        </div>
+      </div>
+      <div class="modalform1-container">
+        <div class="modalform-container">
+          <div class="firstform">
+            <div class="rowform2">
+              <label>Auction Title</label>
+              <span class="auction-static">Color-rush</span>
+            </div>
+            <div class="rowform">
+              <label>Item Name</label>
+              <span class="auction-static">Colorfly</span>
+            </div>
+            <div class="rowform">
+              <label>Type of Art</label>
+              <span class="auction-static">Painting</span>
+            </div>
+            <div class="rowform">
+              <label>Artist</label>
+              <span class="auction-static">John Doe</span>
+            </div>
+            <div class="rowform">
+              <label>Date Created</label>
+              <span class="auction-static">2024-03-20</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modalform-3container">
+        <div class="modalform-3container-content">
+          <div class="thirdform">
+            <div class="rowform2">
+              <label>Payment ID</label>
+              <span class="auction-static">#PAY123456</span>
+            </div>
+            <div class="rowform2">
+              <label>Transaction Date</label>
+              <span class="auction-static">2024-03-20</span>
+            </div>
+            <div class="rowform2">
+              <label>Payment Status</label>
+              <span class="auction-static">Completed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="later2modal">
+        <div class="modalform-2container">
+          <div class="innerform-container">
+            <div class="firstshipform">
+              <div class="rowshipform1">
+                <h2>Payment Details</h2>
+              </div>
+              <div class="rowshipform1">
+                <label>Starting Bid</label>
+                <span class="auction-static">₱5,000.00</span>
+              </div>
+              <div class="rowshipform1">
+                <label>Winning Bid</label>
+                <span class="auction-static">₱7,500.00</span>
+              </div>
+              <div class="rowshipform1">
+                <label>Shipping Fee</label>
+                <span class="auction-static">₱200.00</span>
+              </div>
+              <div class="rowshipform1">
+                <label>Total Amount</label>
+                <span class="auction-static">₱7,700.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <div id="deleteuserModal" class="modal">
+    <div class="modal-content">
+      <p class="modaltext"> Are you sure you want to delete this user?</p>
+       
+      <div class="modaltext" >
+        <p>Name: <span class="modaltext-name">John Doe</span></p>
+        <p>Email: <span class="modaltext-email">johndoe@gmail.com</span></p>
+        <p>Role: <span class="modaltext-role">Customer</span></p>
+        <p>Status: <span class="modaltext-status">Active</span></p>
+      </div>
+  
+      <div class="modalrowdeletebutton">
+        <div>
+          <button class="cancelbtn">Cancel</button>
+        </div>
+        <div>
+          <button class="placebtn">Delete User</button>
+        </div>
+      </div>
+    </div>
+    </div>
+  
+    <div id="deleteuserModal2" class="modal">
+      <div class="modal-content">
+        <p class="modaltext"> User has been successfully Deleted.</p>
+        <div class="modalrowdeletebutton">
+          <div>
+            <button class="placebtn" id="goToUserListBtn">Go To User List</button>
+          </div>
+        </div>
+      </div>
+      </div>
+
+      <!-- MODALS AUCTIONS -->
+<div id="refundpaymentModal" class="refundpaymentmodaladmin">
+  <div class="refundpaymentmodal-content">
+    <div class="modaltitle">
+      <h1>Refund Payment</h1>
+      <span class="close-modal">&times;</span>
+    </div>
+    <div class="layer1modalpay">
+      <div class="modalimage-containerpay">
+        <div class="imagecontentpay">
+          <img src="../../../ADMIN/ICONS/Images example.png" class="image-auctionpay">
+        </div>
+        <div class="carouselimgcontinaerpay">
+          <button title="d" class="nav-button" type=><img src="../ICONS/Arrow Up bid.png" alt=""></button>
+          <div class="carouselimgpay">
+            <div class="imgfitcontainpay">
+              <img src="../ICONS/modal auction example.png" alt="Two Figures" class="carouselimg1pay">
+            </div>
+          </div>
+            <div class="carouselimgpay">
+            <div class="imgfitcontainpay">
+              <img src="../ICONS/modal auction example.png" alt="Two Figures" class="carouselimg1pay">
+            </div>
+          </div>
+          <button class="nav-button" aria-label="Next categories"><img src="../ICONS/Arrow Down bid.png" alt=""></button>
+        </div>
+      </div>
+    </div>
+    <div class="modalform1-containerpay">
+      <div class="modalform-containerpay">
+        <div class="firstformpay">
+          <div class="rowform2pay">
+            <label>Auction Title</label>
+            <span class="auction-static">Color-rush</span>
+          </div>
+          <div class="rowformpay">
+            <label>Item Name</label>
+            <span class="auction-static">Colorfly</span>
+          </div>
+          <div class="rowformpay">
+            <label>Type of Art</label>
+            <span class="auction-static">Painting</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="later2modalpay">
+      <div class="modalform-2containerpay">
+        <div class="innerform-containerpay">
+          <div class="firstshipformpay">
+            <div class="rowshipformpay">
+              <label>Refund Amount</label>
+              <input type="text" class="refund-amount" placeholder="00,000.00">
+            </div>
+            <div class="rowshipformpay">
+              <label>Refund Reason</label>
+              <input type="text" class="refund-reason" placeholder="Enter refund reason">
+            </div>
+            <div class="rowshipformpay">
+              <label>Payment Method</label>
+              <select class="refund-method">
+                <option value="paypal">PayPal</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+        <div class="modalrowbuttonpay">
+          <div>
+            <button class="placebtn" id="saveEditAuctionBtn">Place Refund</button>
+          </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="refundpaymentmodal2" class="modal">
+  <div class="modal-content">
+    <p class="modaltext"> Refund has been successfully Placed.</p>
+    <div class="modalrowdeletebutton">
+      <div>
+        <button class="placebtn" id="goToPaymentListBtn">Go To Payment List</button>
+      </div>
+    </div>
+  </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="../../STATISTICS/admin_statistics.js"></script>
+  <script src="../../STATISTICS/APIs.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="../../STATISTICS/mockData.js"></script>
+  <script src="../PAYMENT/payment_modal.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,10 @@
+@import '../bidding.css';
+@import '../main.css';
+
+
+.MyBid #outbid-bid
+{
+    color: #38C838;
+    font-weight: bold;
+    font-size: 20px;
+}

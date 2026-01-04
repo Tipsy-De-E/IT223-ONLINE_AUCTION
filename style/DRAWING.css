@@ -1,0 +1,115 @@
+
+@import 'auction.css';
+
+.category-specification .DRAWING a:visited 
+{
+  color: #38C838;
+}
+
+
+/* -------- */
+
+/* .products
+  {
+    position: absolute;
+    width: 1366px;
+    max-width: 100%;
+    height: 85px;
+    top: 260px;
+    display: flex;
+    text-wrap: wrap;
+  }
+.painting-products-container 
+{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 15px;
+    margin: auto;
+    position: relative;
+    margin-left: 207px;
+}
+.painting-products
+{
+  display: flex;
+  flex-wrap: wrap; 
+  align-items: flex-start; 
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+
+}
+.product-card 
+{
+    display: flex;
+    background-color: #fff;
+    width: 255px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex-direction: column;
+    transition: transform 0.2s ease-in-out;
+}   
+
+.product-card:hover 
+{
+    transform: scale(1.05);
+}
+.product-image
+{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+  
+.product-details 
+{
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.product-header 
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+  
+.product-name 
+{
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+}
+  
+.product-time 
+{
+    font-size: 14px;
+    color: #666;
+}
+.product-author,
+.product-bid 
+{
+    font-size: 14px;
+    color: #333;
+    margin: 0;
+}
+  
+.view-auction-btn 
+{
+    margin-top: 10px;
+    text-align: center;
+    padding: 8px 0;
+    background-color: #38C838;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+  
+.view-auction-btn:hover 
+{
+    background-color: #02d40d;
+} */

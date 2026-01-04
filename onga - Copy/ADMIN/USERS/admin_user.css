@@ -1,0 +1,1457 @@
+.user_header {
+    margin-top: 2rem;
+    margin-left: 2rem;
+    position: relative;
+    left: 14%;
+    top: 6rem;
+}
+
+.topbar_container-user {
+    display: flex;
+    align-items: center;
+    margin: 2rem 0 1rem 2rem;
+    gap: 2rem;
+    position: relative;
+    left: 14%;
+    top: 6rem;
+}
+
+.admin-search-bar-user {
+    padding: 12px 16px;
+    width: 25rem;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 9999px;
+    box-shadow: 0px 2px 5px 1px rgba(0, 0, 0, 0.14);
+}
+
+.user-filters {
+    display: flex;
+    gap: 1rem;
+    position: relative;
+    left: 33%;
+}
+
+.user-sort,
+.user-role-filter {
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+
+.admin_user-container {
+    display: flex;
+    flex-direction: column;
+    margin-left: 0rem;
+    margin-right: 0rem;
+    position: relative;
+    left: 16%;
+    width: 88%;
+    top: 6rem;
+}
+
+.admin_user-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.user_data {
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+.usertable-navigate {
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    top: 0rem;
+    left: 52rem;
+    column-gap: 3%;
+    height: 3rem;
+    width: 27%;
+}
+
+.userpage-indicator {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    left: -54rem;
+    /* max-width: 102%; */
+    width: 700%;
+}
+
+.usertable-navigatetext {
+    display: flex;
+    position: relative;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 2px 5px 1px rgba(0, 0, 0, 0.14);
+    width: 98rem;
+    height: 2.3rem;
+    left: 0rem;
+    border-radius: 30px;
+    align-items: center;
+    justify-content: center;
+}
+/* --AUCTION-- */
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+.auction_header {
+    display: flex;
+    position: absolute;
+    top: 28%;
+    left: 18%;
+}
+
+.topbar_container-auction {
+    position: absolute;
+    display: flex;
+}
+
+.admin-search-bar-auction {
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 16px;
+    gap: 8px;
+    width: 25rem;
+    height: 3.5vh;
+    top: 10.5rem;
+    left: 15.5rem;
+    background: linear-gradient(0deg, #FFFFFF, #FFFFFF), #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 2px 5px 1px rgba(0, 0, 0, 0.14);
+    border-radius: 9999px;
+}
+
+.add_auction {
+    display: flex;
+    position: relative;
+    width: 9rem;
+    height: 2.3rem;
+    left: 61rem;
+    top: 11rem;
+}
+
+.add-auction-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(0deg, #FFFFFF, #FFFFFF), #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 2px 5px 1px rgba(0, 0, 0, 0.14);
+    border-radius: 30px;
+    cursor: pointer;
+    padding: 0 15px;
+    transition: all 0.3s ease;
+}
+
+.add-auction-btn:hover {
+    background: #f8f8f8;
+    box-shadow: 0px 3px 6px 2px rgba(0, 0, 0, 0.18);
+}
+
+.add-auction-btn img {
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.add-auction-btn span {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    color: #000;
+}
+
+.admin_auction-container {
+    display: flex;
+    position: relative;
+    width: 108%;
+    height: 45rem;
+    left: 18%;
+    top: 10rem;
+}
+
+.add_auction span img {
+    margin-right: 8px;
+    /* Adds a gap of 8px between the image and the text */
+    vertical-align: middle;
+    /* Aligns the image vertically with the text */
+    font-size: 16px;
+}
+
+.newest_auction {
+    display: flex;
+    position: relative;
+    background: linear-gradient(0deg, #FFFFFF, #FFFFFF), #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 2px 5px 1px rgba(0, 0, 0, 0.14);
+    width: 9rem;
+    height: 2.3rem;
+    left: 72rem;
+    top: 8.5rem;
+    border-radius: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+.admin_auction-content {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.auction_data {
+    display: flex;
+    position: relative;
+    left: 0;
+    top: 0rem;
+    gap: 0rem;
+    background: #FFFFFF;
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+    padding: 10px;
+    width: 100%;
+}
+
+table.auction-table {
+    width: 100%;
+    max-width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    box-sizing: border-box;
+}
+
+tr:nth-child(even) {
+    background: rgba(196, 243, 194, 0.43);
+}
+
+tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+table.auction-table th,
+table.auction-table td {
+    padding-top: 18px;
+    padding-bottom: 18px;
+    vertical-align: middle;
+    word-break: break-word;
+}
+
+/* Extra space for Status and Action columns if needed */
+table.auction-table th:nth-child(6),
+table.auction-table th:nth-child(7),
+table.auction-table td:nth-child(6),
+table.auction-table td:nth-child(7) {
+    padding-top: 22px;
+    padding-bottom: 22px;
+}
+
+table,
+th,
+td {
+    border-bottom: 1px solid #ddd;
+    font-family: 'Roboto Condensed';
+    font-style: normal;
+}
+
+th,
+td {
+    padding: 12px 15px;
+    text-align: left;
+    font-family: 'Roboto Condensed';
+    font-style: normal;
+}
+
+.status-text {
+    display: inline-block;
+    padding: 4px 16px;
+    border-radius: 16px;
+    font-size: 0.95em;
+    font-weight: 600;
+    color: #fff;
+    min-width: 80px;
+    text-align: center;
+}
+
+.status-active {
+    background-color: #38c838;
+}
+
+.status-pending {
+    background-color: #ffb300;
+}
+
+.status-suspended {
+    background-color: #ff3b3b;
+}
+
+.status-completed {
+    background-color: #4caf50;
+}
+
+.status-failed {
+    background-color: #e53935;
+}
+
+.columngap-icon {
+    column-gap: 11%;
+    align-items: center;
+    display: flex;
+    box-sizing: border-box;
+}
+
+.table-navigate {
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    top: 46rem;
+    left: -19rem;
+    column-gap: 6%;
+    height: 3rem;
+}
+
+.table-navigatetext {
+    display: flex;
+    position: relative;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 2px 5px 1px rgba(0, 0, 0, 0.14);
+    width: 9rem;
+    height: 2.3rem;
+    left: -4rem;
+    border-radius: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-indicator {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    left: -49rem;
+    max-width: 100%;
+}
+
+
+span.data_action {
+    margin-left: 42px;
+}
+
+.viewuseradmin {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5); /* Semi-transparent background */
+    overflow: auto;
+}
+
+.user-content {
+    background-color: #ffffff;
+    margin: 7% auto;
+    padding: 27px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    width: 89%;
+    position: relative;
+    height: 91%;
+    top: -9%;
+}
+
+.auctionallcontainer{
+      box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25);
+    background-color: #ffffff;
+    border-radius: 8px;
+    height: 122%;
+    position: relative;
+    top: -2%;
+}
+.modaltitle {
+      position: relative;
+    padding: 15px 20px;
+    /* border-bottom: 1px solid #ddd; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.close-modal {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #666;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.close-modal:hover {
+    color: #000;
+}
+
+.layer1modal{
+         height: 17rem;
+    display: flex;
+    left: 0%;
+    position: relative;
+    width: 100%;
+    top: -1%;
+}
+
+.modalimage-container{
+        display: flex;
+    width: 71%;
+    left: 2%;
+    position: relative;
+    overflow: hidden;
+    column-gap: 2%;
+    height: 16rem;
+}
+
+.imagecontent{
+      /* display: flex; */
+    /* width: 127%; */
+}
+
+.image-auction{
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+}
+
+.carouselimgcontinaer{
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    left: 1%;
+    width: 7%;
+    row-gap: 12%;
+    align-items: center;
+    top: 1%;
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.rowfunction{
+      align-items: center;
+    width: 21%;
+    left: 2;
+    position: relative;
+    left: -68%;
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    top: 96%;
+    height: 20%;
+    column-gap: 7%;
+}
+.nav-button{
+        background-color: white;
+    box-shadow: 0 5px 4px rgba(0, 0, 0, 0.233);
+    all: unset;
+}
+.modalform1-container{
+    position: relative;
+    display: flex;
+    left: 25%;
+    width: 41%;
+    top: -41%;
+    height: 41%;
+}
+.modalform-container{
+    flex: 1;
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25);
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 2%;
+    height: 88%;
+}
+
+.carouselimg {
+  transition: border-color 0.3s ease;
+  cursor: pointer;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.carouselimg1{
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.carouselimg.selected {
+  border: 2px solid #38C838; /* Green border for selected image */
+}
+
+.upload-image{
+    font-weight: 800;
+    font-size: 17px;
+    color: #e0e0e0;
+    margin-top: 0px;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    max-width: 100%;
+    width: 161px;
+    height: 41px;
+    padding: 6px;
+    border-radius: 10px;
+    border: none;
+    text-align: center;
+    background-color: #38C838;
+    box-shadow: 0 5px 4px rgba(0, 0, 0, 0.233);
+}
+
+.trash-icon{
+
+}
+
+.modalform-container {
+    flex: 1;
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25);
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 2%;
+    height: 88%;
+}
+
+
+
+.secondform{
+
+}
+
+.later2modal{
+    position: relative;
+    /* display: flex; */
+    top: -68%;
+    width: 87%;
+    height: 41%;
+    left: 7%;
+    /* flex: 1; */
+    /* box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25); */
+    /* background-color: #ffffff; */
+    /* border-radius: 8px; */
+    /* padding: 11px; */
+    height: 45%;
+}
+.modalform-2container{
+    position: relative;
+    /* display: flex; */
+    /* top: -1rem; */
+    width: 66%;
+    height: 41%;
+    left: 0%;
+    /* flex: 1; */
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25);
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 11px;
+    height: 89%;
+}
+
+.modalrowbutton{
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    top: -4rem;
+    width: 22%;
+    left: 75%;
+    column-gap: 6%;
+}
+.cancelbtn{
+     border-radius: 10px;
+    text-align: center;
+    width: 128px;
+    height: 46px;
+    padding: 10px;
+    background: #FFFFFF;
+    border: 2px solid rgba(56, 200, 56, 0.33);
+    color: rgba(80, 151, 76, 0.86);
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    top: 18%;
+    position: relative;
+}
+.cancelbtn:hover{
+  background-color: #02d40d; 
+  color: white;
+  border: none;
+}
+button.placebtn{
+    font-family: 'roboto';
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    max-width: 100%;
+    width: 148px;
+    height: 45px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    text-align: center;
+    background-color: #38C838;
+    box-shadow: 0 5px 4px rgba(0, 0, 0, 0.233);
+}
+button.placebtn:hover
+{ 
+   background-color: #02d40d;
+}
+
+.innerform-container{
+    display: flex;
+    flex-direction: column;
+    width: 98%;
+}
+
+.rowform{
+    margin-top: 5%;
+    display: flex;
+    align-items: center;
+    column-gap: 6%;
+    flex-direction: row;
+}
+.description textarea{
+        width: 90%;
+    height: 197px;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 20px;
+    border: 1px solid;
+    resize: none;
+}
+.description-container{
+    position: relative;
+    display: flex;
+    left: 95%;
+    top: -44%;
+    column-gap: 4%;
+    width: 127%;
+}
+.starttime-container{
+        display: flex;
+    flex-direction: row;
+    position: relative;
+    left: 94%;
+    top: -45%;
+    column-gap: 15%;
+    /* row-gap: 47%; */
+}
+#auctionname input{
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    max-width: 100%;
+    width: 140px;
+    height: 45px;
+}
+.row-category{
+    display: flex;
+    flex-direction: row;
+    column-gap: 12%;
+}
+input#auctionname{
+    width: 67%;
+    height: 1.7rem;
+}
+.rowform1{
+    margin-top: 5%;
+    display: flex;
+    align-items: center;
+    column-gap: 10%;
+    flex-direction: row;
+    width: 49%;
+}
+.rowform2{
+    margin-top: 5%;
+    display: flex;
+    align-items: center;
+    column-gap: 3%;
+    flex-direction: row;
+}
+.rowcategory{
+    margin-top: 5%;
+    display: flex;
+    align-items: center;
+    column-gap: 26%;
+    flex-direction: row;
+}
+.rowsize{
+    margin-top: 5%;
+    display: flex;
+    align-items: center;
+    column-gap: 16%;
+    flex-direction: row;
+}
+.rowtime{
+    margin-top: 5%;
+    /* display: flex; */
+    align-items: center;
+    column-gap: 3%;
+    flex-direction: row;
+}
+.rowinput{
+    display: flex;
+    flex-direction: column;
+    width: 249%;
+    row-gap: 0.7rem;
+}
+.inputstart{
+    width: 39%;
+    height: 1.5rem;
+}
+.rowshipform{
+        margin-top: 5%;
+    display: flex;
+    align-items: center;
+    column-gap: 4%;
+    flex-direction: row;
+    width: 119%;
+    
+}
+.rowshipform1{
+    margin-top: 1%;
+    display: flex;
+    align-items: center;
+    column-gap: 10%;
+    flex-direction: row;
+    width: 58%;
+}
+.rowspayment{
+    margin-top: 4%;
+    display: flex;
+    align-items: center;
+    column-gap: 3%;
+    flex-direction: row;
+    width: 58%;
+}
+.rowshipform1{
+    margin-top: 1%;
+    display: flex;
+    align-items: center;
+    column-gap: 5%;
+    flex-direction: row;
+    width: 95%;
+}
+.rowshipform2{
+    margin-top: 4%;
+    display: flex;
+    align-items: center;
+    column-gap: 4%;
+    flex-direction: row;
+    width: 76%;
+}
+.shipauctionname{
+    width: 67%;
+    height: 1.7rem;
+}
+input#shipauctionname{
+    width: 54%;
+    height: 1.7rem;
+}
+.auctionname1{
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    max-width: 100%;
+    width: 140px;
+    height: 45px;
+}
+
+input#auctionname1{
+    width: 43%;
+    height: 1.7rem;
+}
+input#auctionname2{
+    width: 34.5%;
+height: 1.7rem;
+}
+
+.bid-increase {
+    background-color: #38C838;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 0 15px;
+    cursor: pointer;
+    margin-top: 0px;
+    height: 33px;
+    width: 44px;
+  }
+  .bid-increase:hover {
+    background-color: #02d40d;
+  }
+.bid-input1{
+    position: relative;
+    left: -4%;
+}
+.bid-input2{
+    position: relative;
+    left: -3%;
+}
+.bid-input3{
+    position: relative;
+    left: -2.2%;
+}
+img.plusicon{
+    position: relative;
+    top: 5%;
+    left: -10%;
+}
+
+.viewauctionmodaladmin {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4);
+}
+
+.auctionmodal-content {
+    background-color: #ffffff;
+    margin: 7% auto;
+    padding: 27px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    width: 89%;
+    position: relative;
+    height: 91%;
+    top: -9%;
+}
+
+.auctionallcontainer{
+      box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25);
+    background-color: #ffffff;
+    border-radius: 8px;
+    height: 122%;
+    position: relative;
+    top: -2%;
+}
+.modaltitle {
+      position: relative;
+    padding: 15px 20px;
+    /* border-bottom: 1px solid #ddd; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.close-modal {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #666;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.close-modal:hover {
+    color: #000;
+}
+
+.layer1modal{
+         height: 17rem;
+    display: flex;
+    left: 0%;
+    position: relative;
+    width: 100%;
+    top: -1%;
+}
+
+.modalimage-container{
+        display: flex;
+    width: 71%;
+    left: 2%;
+    position: relative;
+    overflow: hidden;
+    column-gap: 2%;
+    height: 16rem;
+}
+
+.imagecontent{
+      /* display: flex; */
+    /* width: 127%; */
+}
+
+.image-auction{
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+}
+
+.carouselimgcontinaer{
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    left: 1%;
+    width: 7%;
+    row-gap: 12%;
+    align-items: center;
+    top: 1%;
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.rowfunction{
+      align-items: center;
+    width: 21%;
+    left: 2;
+    position: relative;
+    left: -68%;
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    top: 96%;
+    height: 20%;
+    column-gap: 7%;
+}
+.nav-button{
+        background-color: white;
+    box-shadow: 0 5px 4px rgba(0, 0, 0, 0.233);
+    all: unset;
+}
+.modalform1-container{
+    position: relative;
+    display: flex;
+    left: 25%;
+    width: 41%;
+    top: -41%;
+    height: 41%;
+}
+.modalform-container{
+    flex: 1;
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25);
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 2%;
+    height: 88%;
+}
+
+
+.modalform-container {
+    flex: 1;
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25);
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 2%;
+    height: 88%;
+}
+
+
+
+.secondform{
+
+}
+
+.modalrowbutton{
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    top: -4rem;
+    width: 22%;
+    left: 75%;
+    column-gap: 6%;
+}
+.cancelbtn{
+     border-radius: 10px;
+    text-align: center;
+    width: 128px;
+    height: 46px;
+    padding: 10px;
+    background: #FFFFFF;
+    border: 2px solid rgba(56, 200, 56, 0.33);
+    color: rgba(80, 151, 76, 0.86);
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    top: 18%;
+    position: relative;
+}
+.cancelbtn:hover{
+  background-color: #02d40d; 
+  color: white;
+  border: none;
+}
+.placebtn{
+      font-family: 'roboto';
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    max-width: 100%;
+    width: 140px;
+    height: 45px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    text-align: center;
+    background-color: #38C838;
+    box-shadow: 0 5px 4px rgba(0, 0, 0, 0.233);
+}
+.placebtn:hover
+{ 
+   background-color: #02d40d;
+}
+.firstform{
+    position: relative;
+    width: 58%;
+    display: flex;
+    flex-direction: column;
+    height: 109%;
+    top: -6%;
+    column-gap: 6px;
+}
+.innerform-container{
+    display: flex;
+    flex-direction: column;
+    width: 98%;
+}
+
+.rowform{
+    margin-top: 5%;
+    display: flex;
+    align-items: center;
+    column-gap: 6%;
+    flex-direction: row;
+}
+
+/* Delete Auction Modal Styles */
+#deleteuserModal.modal, #deleteuserModal2.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.1);
+}
+#deleteuserModal .modal-content, #deleteuserModal2 .modal-content {
+    background-color: #fff;
+    margin: 4% auto;
+    padding: 30px 40px 40px 40px;
+    border-radius: 8px;
+    width: 50%;
+    /* max-width: 500px; */
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    position: relative;
+    height: 56%;
+}
+#deleteuserModal .modaltext, #deleteuserModal2 .modaltext {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #222;
+    margin-bottom: 30px;
+    margin-top: 10px;
+}
+.modalrowdeletebutton {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    position: relative;
+    top: 20rem;
+}
+#deleteuserModal .placebtn {
+    background-color: #1ae221;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 32px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    height: 87%;
+    width: 120%;
+}
+#deleteuserModal .placebtn:hover {
+    background-color: #00c914;
+}
+#deleteuserModal2 .modal-image {
+    width: 90px;
+    height: 90px;
+    margin: 20px auto 20px auto;
+    display: block;
+    position: relative;
+    top: 3rem;
+}
+#deleteuserModal2 .proceed-to-checkout {
+    background-color: #1ae221;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 32px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 18px;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+#deleteuserModal2 .proceed-to-checkout:hover {
+    background-color: #00c914;
+}
+#deleteuserModal .close-modal, #deleteuserModal2 .close-modal {
+    position: absolute;
+    top: 18px;
+    right: 24px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #222;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+#deleteuserModal .close-modal:hover, #deleteuserModal2 .close-modal:hover {
+    color: #00c914;
+}
+
+/* Hide all modals by default */
+.modal,
+.viewuseradmin,
+.viewauctionmodaladmin {
+  display: none;
+}
+
+/* --- DELETE USER MODAL CUSTOM STYLES --- */
+#deleteuserModal .modal-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 32px 32px 32px;
+  width: 100%;
+  max-width: 480px;
+  min-width: 340px;
+  margin: 6% auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+  background: #fff;
+}
+#deleteuserModal .modaltext {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 18px;
+  margin-top: 0;
+  text-align: center;
+}
+#deleteuserModal .modaltext + .modaltext {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #222;
+  margin-bottom: 32px;
+  margin-top: 0;
+  text-align: left;
+  width: 100%;
+  max-width: 340px;
+  margin-left: auto;
+  margin-right: auto;
+}
+#deleteuserModal .modaltext span {
+  font-weight: 400;
+  color: #222;
+}
+#deleteuserModal .modalrowdeletebutton {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 24px;
+  position: static;
+}
+#deleteuserModal .modalrowdeletebutton > div {
+  margin: 0;
+}
+#deleteuserModal .cancelbtn {
+  background: #38C838;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-right: 0;
+}
+#deleteuserModal .cancelbtn:hover {
+  background: #02d40d;
+}
+#deleteuserModal .placebtn {
+  background: #38C838;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+#deleteuserModal .placebtn:hover {
+  background: #02d40d;
+}
+.modalform-3container{
+    position: relative;
+    display: flex;
+    left: 67%;
+    width: 32%;
+    top: -82%;
+    height: 20%;
+}
+.modalform-3container-content{
+    flex: 1;
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25);
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: -3%;
+    height: 100%;
+}
+.rowform2{
+    display: flex;
+    flex-direction: row;
+    column-gap: 6%;
+}
+.modalform-4container{
+    position: relative;
+    display: flex;
+    left: 67%;
+    width: 32%;
+    top: -81%;
+    height: 18%;
+}
+.modalform-4container-content{
+    flex: 1;
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25);
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: -3%;
+    height: 99%;
+}
+.thirdform{
+    position: relative;
+    left: 4%;
+    top: 1%;
+    width: 94%;
+}
+.fourthform{
+    position: relative;
+    left: 4%;
+    top: -3%;
+    width: 94%;
+}
+    .modalform-3container-content .thirdform .rowform2 {
+        margin-top: 3%;
+    }
+    .modalform-4container-content .fourthform .rowform2 {
+        margin-top: 3%;
+    }
+    .modalform-2container .firstshipform .rowshipform1 {
+        margin-top: 3%;
+    }
+.firstshipform{
+    position: relative;
+    top: -1rem;
+    left: 1%;
+}
+
+/* Only targets the Suspend User button */
+.suspendplacebtn {
+  background-color: #F01B1B !important;
+  color: #fff;
+}
+.suspendplacebtn:hover {
+  background-color: #b30000 !important;
+}
+.modalrowbutton1{
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    top: -4.5rem;
+    width: 13%;
+    left: 79%;
+    column-gap: 6%;
+}
+
+/* Suspend User Modal Styles */
+#suspenduserModal.modal, #suspenduserModal2.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.1);
+}
+
+#suspenduserModal .modal-content, #suspenduserModal2 .modal-content {
+    background-color: #fff;
+    margin: 4% auto;
+    padding: 30px 40px 40px 40px;
+    border-radius: 8px;
+    width: 50%;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    position: relative;
+    height: 56%;
+}
+
+#suspenduserModal .modaltext, #suspenduserModal2 .modaltext {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #222;
+    margin-bottom: 30px;
+    margin-top: 10px;
+}
+
+#suspenduserModal .modalrowdeletebutton, #suspenduserModal2 .modalrowdeletebutton {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    position: relative;
+    top: 20rem;
+}
+
+#suspenduserModal .placebtn, #suspenduserModal2 .placebtn {
+    background-color: #1ae221;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 32px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    height: 87%;
+    width: 120%;
+}
+
+#suspenduserModal .placebtn:hover, #suspenduserModal2 .placebtn:hover {
+    background-color: #00c914;
+}
+
+#suspenduserModal .close-modal, #suspenduserModal2 .close-modal {
+    position: absolute;
+    top: 18px;
+    right: 24px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #222;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+#suspenduserModal .close-modal:hover, #suspenduserModal2 .close-modal:hover {
+    color: #00c914;
+}
+
+/* Reactivate User Modal Styles */
+#reactivateuserModal.modal, #reactivateuserModal2.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.1);
+}
+
+#reactivateuserModal .modal-content, #reactivateuserModal2 .modal-content {
+    background-color: #fff;
+    margin: 4% auto;
+    padding: 30px 40px 40px 40px;
+    border-radius: 8px;
+    width: 50%;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    position: relative;
+    height: 56%;
+}
+
+#reactivateuserModal .modaltext, #reactivateuserModal2 .modaltext {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #222;
+    margin-bottom: 30px;
+    margin-top: 10px;
+}
+
+#reactivateuserModal .modalrowdeletebutton, #reactivateuserModal2 .modalrowdeletebutton {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    position: relative;
+    top: 20rem;
+}
+
+#reactivateuserModal .placebtn, #reactivateuserModal2 .placebtn {
+    background-color: #1ae221;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 32px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    height: 87%;
+    width: 120%;
+}
+
+#reactivateuserModal .placebtn:hover, #reactivateuserModal2 .placebtn:hover {
+    background-color: #00c914;
+}
+
+#reactivateuserModal .close-modal, #reactivateuserModal2 .close-modal {
+    position: absolute;
+    top: 18px;
+    right: 24px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #222;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+#reactivateuserModal .close-modal:hover, #reactivateuserModal2 .close-modal:hover {
+    color: #00c914;
+}

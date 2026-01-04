@@ -1,0 +1,493 @@
+@import url(auctionbid2.css);
+
+@import url(header.css);
+
+*
+{
+  margin: 0%;
+  padding: 0%;
+}
+
+.auction-description
+{
+  height: 900px;
+}
+.container_contentImage{
+    position: absolute;
+    width: 474px;
+    height: 460px;
+    left: 50px;
+    top: 200px;
+    border-radius: 10px;
+  }
+  .auctionimgtextcontainer{
+    display: flex;
+    position: relative;
+    width: 100%;
+    padding: 0%;
+    height: 458px;
+    top: 87px;
+  }
+ 
+  .main_contenttext{
+      position: absolute;
+    width: 650px;
+    height: 439px;
+    left: 0%;
+    top: 0rem;
+    background: #FFFFFF;
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+    padding: 10px;
+  }
+.cimage {
+    /* display: flex; */
+    position: relative;
+    /* left: 54px; */
+    /* top: 23px; */
+    width: 100%;
+    object-fit: cover;
+}
+.cimage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 1px 4px 4px 1px rgba(0, 0, 0, 0.20);
+}
+.image2layer{
+  position: absolute;
+  display: flex;
+  top: 310px;
+  left: 56px;
+}
+.imagecontentcontainer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  position: absolute;
+  left: 13px;
+
+}
+.smallimage3{
+  display: flex;
+  column-gap: 58px;
+  height: 6rem; 
+}
+.image1{
+  border-radius: 10px;
+  box-shadow: 1px 4px 4px 1px rgba(0, 0, 0, 0.20);
+}
+.Arrow2{
+
+}
+.Arrow1{
+}
+.auctionimgcontainer{
+      display: flex;
+    left: 2%;
+    position: relative;
+    width: 41%;
+    column-gap: 2%;
+}
+.innerimgcontainer{
+    display: flex;
+    position: relative;
+    width: 87%;
+    /* overflow: overlay; */
+    overflow: hidden;
+    justify-content: space-around;
+}
+img.auctionimg{
+      max-width: 100%;
+    max-height: 100%;
+}
+.carouselimgcontinaer{
+      display: flex;
+    position: relative;
+    flex-direction: column;
+    left: 4%;
+    width: 16%;
+    row-gap: 5%;
+    align-items: center;
+    top: 4%;
+    max-width: 100%;
+    max-height: 100%;
+}
+.carouselimg{
+    display: flex;
+    overflow: hidden;
+    object-fit: contain;
+    position: relative;
+    max-width: 100%;
+    max-height: 100%;
+}
+.nav-button{
+       background-color: white;
+    box-shadow: 0 5px 4px rgba(0, 0, 0, 0.233);
+    all: unset;
+}
+.imgfitcontain{
+ max-width: 100%;
+  max-height: 100%;
+}
+img.carouselimg1{
+      max-width: 100%;
+    max-height: 100%;
+}
+.carouselimg {
+    transition: border-color 0.3s ease;
+    cursor: pointer;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.carouselimg.selected {
+    border: 2px solid #38C838; /* Green border for selected image */
+}
+.innertextcontainer{
+     display: flex;
+    position: relative;
+    width: 49%;
+    left: 8%;
+}
+.hrlayer1{
+  position: absolute;
+  top: 150px;
+  width: 650px;
+}
+.layer1{
+display: flex;
+ 
+ padding: 10px;
+}
+.innerlayer1{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  column-gap: 320px;
+  position: absolute;
+  top: 160px;
+}
+.socialicons{
+  display: flex;
+column-gap: 12px;
+}
+.texttitle{
+  font-family: 'Roboto Flex';
+  font-size: 24px;
+}
+.Timetitle{
+font-family: 'Roboto Condensed';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 40px;
+letter-spacing: 1px;
+color: #FF0000;
+}
+.makertitle{
+  position: absolute;
+  display: flex;
+  top: 190px;
+  padding-left: 2px;
+  margin-top: 10px;
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 40px;
+  letter-spacing: 1px;
+  color: #000000;
+}
+.sizetitle{
+  position: absolute;
+  display: flex;
+  top: 219px;
+  padding-left: 2px;
+  margin-top: 10px;
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 40px;
+  letter-spacing: 2px;
+  color: #000000;
+}
+.categorytitle{
+
+font-family: 'Roboto Condensed';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 40px;
+
+letter-spacing: 1px;
+
+color: #000000;
+}
+.layercurrent{
+  position: absolute;
+  top: 350px;
+}
+.currentbidtext{
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 40px;
+  letter-spacing: 1px;
+  color: #000000;
+  padding-left: 15px;
+}
+.layer2{
+  position: absolute;
+  display: flex;
+  flex-direction: row;
+  top: 255px;
+  padding-left: 11px;
+  align-items: center;
+}
+
+hr{
+ position: relative;
+top: 110px;
+}
+.p{
+
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 28px;
+  /* or 200% */
+  display: flex;
+  align-items: center;
+  text-align: justify;
+  letter-spacing: 1px;
+  
+  color: #000000;
+}
+.layer3 {
+  position: absolute;
+  display: flex;
+  flex-direction: row;
+  top: 390px;
+  padding-left: 15px;
+  column-gap: 20px;
+}
+
+
+.bid-input {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  gap: 10px;
+}
+
+#bid-amount {
+  flex-grow: 1;
+  padding: 10px;
+  font-size: 18px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  text-align: right;
+  width: 300px;
+}
+
+.currency-symbol {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.bid-increase {
+  background-color: #38C838;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 0 15px;
+  cursor: pointer;
+  margin-top: 0px;
+  height: 40px;
+  width: 50px;
+}
+.bid-increase:hover {
+  background-color: #02d40d;
+}
+
+.bid-now
+{
+  font-weight: 800;
+  font-size: 20px;
+  color: #e0e0e0;
+    margin-top: 0px;
+    border: none; 
+    outline: none;
+    box-shadow: none;
+    max-width: 100%;
+    width: 199px;
+    height: 45px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    text-align: center;
+    background-color: #38C838;
+    box-shadow: 0 5px 4px rgba(0, 0, 0, 0.233);
+}
+.bid-now:hover
+{ 
+    background-color: #02d40d; 
+}
+    
+.register
+ {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    font-family: "Roboto Flex", sans-serif;
+    text-decoration: none;
+    
+}
+/* Tab Container */
+.tab-container {
+  position: relative;
+  top: 7rem;
+}
+
+/* Tab Buttons */
+.tabs {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.tab-btn {
+      /* padding: 10px 20px; */
+    /* background: #f1f1f1; */
+    /* border: none; */
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.tab-btn.active {
+  
+  color:  #38C838;
+}
+
+/* Tab Panels */
+.tab-panel {
+  display: none;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.tab-panel.active {
+  display: block;
+  border: white;
+}
+
+/* Additional Styling for Content */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table, th, td {
+  border-bottom: 1px solid #ddd;
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+}
+
+ul {
+  list-style-type: none;
+  padding-left: 20px;
+}
+
+ul li:before {
+  content: "• ";
+  color: #4CAF50;
+}
+tr:nth-child(even) {
+  background: rgba(196, 243, 194, 0.43);
+}
+
+tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+.auction-container {
+  border-radius: 8px;
+  padding: 20px;
+  
+}
+
+.auction-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.time-remaining {
+  font-weight: bold;
+}
+
+.auction-end {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+.countdown-timer {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 20px;
+}
+
+.timer-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 22%;
+}
+
+.timer-value {
+  background-color: #f8f9fa;
+  border: 1px solid #4CAF50;
+  padding: 10px 15px;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 4px;
+}
+
+.timer-label {
+  margin-top: 5px;
+  color: #777;
+  font-size: 12px;
+}
+
+.auction-content {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.auction-details h1 {
+  font-size: 24px;
+  margin-bottom: 5px;
+} 

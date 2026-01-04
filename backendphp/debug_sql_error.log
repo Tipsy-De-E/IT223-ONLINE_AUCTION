@@ -1,0 +1,1 @@
+Cannot add or update a child row: a foreign key constraint fails (`klas_db`.`auction`, CONSTRAINT `auction_ibfk_2` FOREIGN KEY (`Category_id`) REFERENCES `category` (`Category_id`) ON DELETE CASCADE ON UPDATE CASCADE)

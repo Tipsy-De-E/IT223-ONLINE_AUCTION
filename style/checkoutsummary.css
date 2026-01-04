@@ -1,0 +1,575 @@
+@import 'afterlogin.css';
+
+
+
+*
+{
+  margin: 0;
+  padding: 0%;
+}
+.date-release p{
+    position: absolute;
+    font-size: 20px;
+    left: 14px;
+    margin: 20px;
+
+    font-family: 'Roboto Condensed';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 24px;
+
+    display: flex;
+    align-items: center;
+    letter-spacing: 1px;
+
+    color: #000000;
+}
+
+.logo
+{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 110px;
+  height: 80px;
+  margin-bottom: 40%;
+}
+/*
+icon 
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 12.5%;
+bottom: 12.5%;
+
+/* M3/sys/light/on-surface 
+background: #1D1B20;
+
+
+/* icon 
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 12.5%;
+bottom: 12.5%;
+
+/* M3/sys/light/on-surface 
+background: #1D1B20; */
+
+.filter-box {
+  width: 181px;
+  padding: 10px;
+  border-radius: 5px;
+  font-family: "Roboto Flex", sans-serif;
+  font-size: 14px;
+  background-color: #fff;
+  }
+  
+  .filter-group {
+    margin-bottom: 5px;
+    margin: 10px;
+  }
+  
+  .filter-heading {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 20px;
+  }
+  
+  .subheading {
+    font-size: 15px;
+    margin-top: 5px;
+    margin-bottom: 9px;
+    font-weight: bold;
+    text-indent: 30px;
+  }
+  label {
+    display: block;
+    margin: 2px 0;
+    text-indent: 15px;
+  }
+  .container_contentImage{
+    position: absolute;
+    width: 474px;
+    height: 460px;
+    left: 200px;
+    top: 260px;
+    border-radius: 10px;
+  }
+  .main_contenttext{
+    position: absolute;
+    width: 650px;
+    height: 439px;
+    left: 669px;
+    top: 270px;
+    background: #FFFFFF;
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+    padding: 10px;
+  }
+.cimage {
+  display: flex;
+  position: absolute;
+  left: 54px;
+  top: 23px;
+}
+.cimage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 1px 4px 4px 1px rgba(0, 0, 0, 0.20);
+}
+.image2layer{
+  position: absolute;
+  display: flex;
+  top: 358px;
+  left: 26px;
+}
+.imagecontentcontainer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  position: absolute;
+  left: 13px;
+}
+.smallimage3{
+  display: flex;
+  justify-content: space-between;
+  column-gap: 40px;
+  
+}
+.image1{
+  border-radius: 10px;
+  box-shadow: 1px 4px 4px 1px rgba(0, 0, 0, 0.20);
+}
+.Arrow2{
+  position: absolute;
+  left: 16px;
+  top: 162px;
+}
+.Arrow1{
+  position: absolute;
+  left: 421px;
+  top: 161px;
+}
+.boxhead{
+     box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 1px;
+    padding: 10px;
+    width: 100%;
+    height: 60px;
+    top: 2%;
+    display: flex;
+}
+  .innerbox{
+     display: flex;
+    flex-direction: row;
+    padding: 5px;
+    top: 13px;
+    left: 40px;
+    position: relative;
+    column-gap: 20px;
+    font-family: 'Roboto';
+    font-style: normal;
+  }
+ .checkout
+ {
+  margin-top: 2%;
+}
+
+  .checkoutbox1{
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+    width: 675px;
+    height: 785px;
+    top: 50px;
+    position: relative;
+    left: 4%;
+    padding: 15px;
+  }
+  .checkoutbox2{
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+    width: 449px;
+    height: 498px;
+    bottom: 766px;
+    display: flex;
+    position: relative;
+    left: 60%;
+    padding: 15px;
+  }
+  .delivaddress{
+       font-family: 'Roboto';
+    font-style: normal;
+    font-size: 18px;
+    display: flex;
+    flex-direction: row;
+    /* display: block; */
+    position: absolute;
+  }
+  .boxinformation1{
+       box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    width: 650px;
+    height: 80px;
+    top: 50px;
+    position: relative;
+    /* left: 0; */
+    padding: 10px;
+  }
+  .boxinformation2{
+      box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    width: 640px;
+    height: 130px;
+    top: 67px;
+    position: relative;
+    padding: 15px;
+  }
+  .rowbox{
+       display: flex;
+    flex-direction: row;
+    /* justify-content: space-between; */
+    align-items: center;
+    margin-bottom: 10px;
+    column-gap: 200px;
+  }
+  .boxtext1{
+    font-family: 'Roboto';
+    font-style: normal;
+    font-size: 18px;
+    /* display: block; */
+  }
+  .boxtext2{
+       position: relative;
+    top: 20px;
+  }
+.locationtext{
+    font-family: 'Roboto';
+    font-style: normal;
+    font-size: 21px;
+    /* display: block; */
+    font-weight: 500;
+}
+  .location{
+      width: 637px;
+    height: 111px;
+    resize: none;
+    border: 1px solid #FFFFFF;
+    font-family: 'Roboto';
+    font-style: normal;
+    font-size: 20px;
+    font-weight: 300;
+  }
+  .shipbox{
+    border-radius: 10px;
+    width: 640px;
+    height: 160px;
+    top: 70px;
+    position: relative;
+    padding: 15px;
+    left: -10px;
+  }
+  .boxchoicehip{
+     display: flex;
+    flex-direction: row;
+    row-gap: 10px;
+    flex-wrap: wrap;
+  }
+  .boxchoiceship{
+        /* box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.15); */
+    border-radius: 10px;
+    width: 634px;
+    height: 50px;
+    top: 5px;
+    position: relative;
+    padding: 10px;
+    border: 1px solid #000000;
+    border-radius: 10px;
+  }
+  .rowship{
+        display: flex;
+    flex-direction: row;
+    top: 15px;
+    position: relative;
+    column-gap: 10px;
+  }
+  .radioend{
+    display: flex;
+    position: relative;
+    left: 560px;
+    top: -26px;
+  }
+  .shiptext{
+        display: flex;
+    padding-top: 2px;
+  }
+  .rowship1{
+      display: flex;
+    flex-direction: row;
+    top: 10px;
+    position: relative;
+    column-gap: 10px;
+  }
+  .radioend1{
+       display: flex;
+    position: relative;
+    left: 600px;
+    top: -14px;
+  }
+  .shiptext1{
+        display: flex;
+    padding-top: 6px;
+  }
+  .boxattention{
+    display: flex;
+    position: relative;
+    top: 9px;
+    left: 0px;
+    align-items: center;
+    column-gap: 7px;
+  }
+  .attentionicon{
+    display: flex;
+    flex-direction: row;
+  }
+  img.attentionimg{
+    width: 25px;
+  }
+  
+  .paymentbox{
+    border-radius: 10px;
+    width: 640px;
+    height: 240px;
+    top: 35px;
+    position: relative;
+    padding: 15px;
+    left: -10px;
+  }
+  .boxchoicepaygap{
+    display: flex;
+    flex-direction: row;
+    row-gap: 10px;
+    flex-wrap: wrap;
+  }
+  .boxchoicepay{
+    display: flex;
+    flex-direction: row;
+    row-gap: 10px;
+    flex-wrap: wrap;
+    position: relative;
+    top: 15px;
+    left: 10px;
+  }
+  .boxchoicespay{
+        /* box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.15); */
+    border-radius: 10px;
+    width: 634px;
+    height: 50px;
+    top: 5px;
+    position: relative;
+    padding: 10px;
+    border: 1px solid #000000;
+    border-radius: 10px;
+  }
+  
+  .radioend1{
+    display: flex;
+    position: relative;
+    left: 600px;
+    top: -15px;
+  }
+  .paytext1{
+        display: flex;
+    padding-top: 2px;
+  }
+  .rowpay1{
+    display: flex;
+    flex-direction: row;
+    top: 10px;
+    position: relative;
+    column-gap: 10px;
+    left: 10px;
+  }
+  .radioend2{
+    display: flex;
+    position: relative;
+    left: 560px;
+    top: -20px;
+  }
+  .paytext2{
+        display: flex;
+    padding-top: 6px;
+  }
+ .radioend3{
+  display: flex;
+  position: relative;
+  left: 600px;
+  top: -18px;
+ }
+ .bidcartsummary{
+  font-family: 'Roboto';
+font-style: normal;
+font-size: 18px;
+display: flex;
+flex-direction: row;
+/* display: block; */
+position: absolute;
+}
+.bidimagebox{
+  display: flex;
+  flex-direction: row;
+  position: relative;
+  top: auto;
+  column-gap: 14px;
+}
+.bidcartbox{
+    position: absolute;
+    top: 60px;
+}
+.layer1bid{
+  margin-bottom: 45px;
+  font-family: 'Roboto';
+  font-style: normal;
+  font-size: 18px;
+}
+#made{
+  font-size: 13px;
+  font-weight: 300;
+}
+.layer2bid{
+  margin-bottom: 0px;
+  font-family: 'Roboto';
+  font-style: normal;
+  font-size: 14px;
+  font-weight: 300;
+}
+hr.bidhr{
+      /* display: flex; */
+      position: absolute;
+      top: 200px;
+      width: 450px;
+}
+.bidspentbox{
+  display: flex;
+  /* align-items: center; */
+  /* justify-content: space-between; */
+  position: absolute;
+  top: 217px;
+  flex-direction: column;
+  row-gap: 10px;
+}
+.unitpricetext{
+       display: flex;
+    flex-direction: row;
+    column-gap: 320px;
+}
+.Quantitytext{
+      display: flex;
+    flex-direction: row;
+    column-gap: 330px;
+}
+.vattaxtext{
+      display: flex;
+    flex-direction: row;
+    column-gap: 287px;
+}
+.itemsubtext{
+     display: flex;
+    display: flex;
+    flex-direction: row;
+    column-gap: 292px;
+}
+.shiptotaltext{
+     display: flex;
+    flex-direction: row;
+    column-gap: 287px;
+}
+.totalpaytext{
+    display: flex;
+    flex-direction: row;
+    column-gap: 286px;
+}
+.rowbutton{
+  position: absolute;
+  display: flex;
+  top: 78%;
+  left: 18%;
+  column-gap: 20px;
+}
+
+.boxattentionbid{
+  display: flex;
+  position: relative;
+  top: 211px;
+  left: 0px;
+  align-items: center;
+  column-gap: 7px;
+  font-family: 'Roboto';
+  font-weight: 300;
+  color: red;
+}
+.bidattentiontext{
+      padding-top: 18px;
+}
+.placelaterbtn{
+      border-radius: 10px;
+    text-align: center;
+    width: 150px;
+    height: 45px;
+    padding: 10px;
+    background: #FFFFFF;
+    border: 2px solid rgba(56, 200, 56, 0.33);
+    color: rgba(80, 151, 76, 0.86);
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    top: 18%;
+    position: relative;
+}
+.placelaterbtn:hover{
+  background-color: #02d40d; 
+  color: white;
+  border: none;
+}
+.placeorderbtn
+{
+  font-family: 'roboto';
+  margin-top: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    border: none; 
+    outline: none;
+    box-shadow: none;
+    max-width: 100%;
+    width: 150px;
+    height: 45px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    text-align: center;
+    background-color: #38C838;
+    box-shadow: 0 5px 4px rgba(0, 0, 0, 0.233);
+    
+}
+button:hover
+{ 
+    background-color: #02d40d; 
+}
+   
+
+
+.attentioniconbid{
+  display: flex;
+  flex-direction: row;
+}
+img.bidattentionimg{
+  width: 25px;
+}
